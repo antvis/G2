@@ -27,7 +27,7 @@ export const Venn: DC<VennOptions> = (options) => {
       ...d,
       sets: d[sets],
       size: d[size],
-      [key]: d.sets.join('&'),
+      [key]: d[sets].join('&'),
     }));
     // Sort data, avoid data occlusion.
     vennData.sort((a, b) => a.sets.length - b.sets.length);
