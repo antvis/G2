@@ -8,7 +8,7 @@ Bug 修复和新功能必须包含测试，必要时请附上性能测试。
 Contributors guide: https://github.com/antvis/g2/blob/master/CONTRIBUTING.md
 -->
 
-##### Checklist
+### Checklist
 
 <!-- Remove items that do not apply. For completed items, change [ ] to [x]. -->
 
@@ -17,6 +17,13 @@ Contributors guide: https://github.com/antvis/g2/blob/master/CONTRIBUTING.md
 - [ ] commit message follows commit guidelines
 - [ ] documents are updated
 
-##### Description of change
+### Description of change
 
 <!-- Provide a description of the change below this comment. -->
+
+
+### Screenshot
+
+|  Before  |  After  |
+|----------|---------|
+|    ❌    |    ✅    |
