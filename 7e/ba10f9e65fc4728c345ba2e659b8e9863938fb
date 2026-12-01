@@ -1,0 +1,20 @@
+package.json
+  s_b52efdb630f5cd::t_ff5b9bea17203d 151
+  s_b52efdb630f5cd::t_470cd63ec0dcc6 156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7eba10f9e65fc4728c345ba2e659b8e9863938fb",
+  "prompts": {},
+  "sessions": {
+    "s_b52efdb630f5cd": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "1540ec0a-a4b2-4e92-a186-d8a838f865fc",
+        "model": "codefuse_official_channel/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}
