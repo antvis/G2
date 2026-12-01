@@ -36,7 +36,7 @@ function pack(options: PackOptions) {
     const [offsetX, offsetY] =
       row <= 1
         ? [
-            (innerWidth - pcount * size) / (pcount - 1),
+            pcount <= 1 ? 0 : (innerWidth - pcount * size) / (pcount - 1),
             (innerHeight - size) / 2,
           ]
         : [0, 0];
