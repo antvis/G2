@@ -103,7 +103,7 @@ function createSumOrder(
   const I = indexOf(data);
   const groups = Array.from(group(I, (i) => S[+i]).entries());
   const seriesSum = new Map(
-    groups.map(([k, GI]) => [k, GI.reduce((s, i) => s + +Y[i])] as const),
+    groups.map(([k, GI]) => [k, GI.reduce((s, i) => s + +Y[i], 0)] as const),
   );
   return ascendingComparator((i: number) => seriesSum.get(S[i]));
 }
