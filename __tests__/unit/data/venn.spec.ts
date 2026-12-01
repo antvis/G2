@@ -21,4 +21,16 @@ describe('Venn', () => {
     expect(layout[0]._path).toBeInstanceOf(Function);
     expect(layout[6]._key).toBe('A&B&C');
   });
+
+  it('Venn({...}) supports custom sets and size fields', async () => {
+    const data = [
+      { members: ['A'], count: 10 },
+      { members: ['B'], count: 8 },
+      { members: ['A', 'B'], count: 2 },
+    ];
+    const v = Venn({ sets: 'members', size: 'count' });
+    const layout = await v(data);
+    expect(layout.map((d) => d.key)).toEqual(['A', 'B', 'A&B']);
+    expect(layout[2].path).toBeInstanceOf(Function);
+  });
 });
