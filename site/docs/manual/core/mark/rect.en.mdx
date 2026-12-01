@@ -173,7 +173,7 @@ For more `transform` configurations, please check the [transform](/en/manual/cor
 
 | Property          | Description                                                                                                                                                              | Type                                                               | Default   |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ | --------- |
-| radius            | Border radius for all four corners of the rectangle                                                                                                                      | number \| (datum, index, data, column) => number                   | `0`       |
+| radius            | Border radius of the rectangle, supporting numeric arrays similar to CSS `border-radius`                                                                                               | number \| number[] \| (datum, index, data, column) => number \| number[]          | `0`       |
 | radiusTopLeft     | Border radius for top-left corner                                                                                                                                        | number \| (datum, index, data, column) => number                   | `0`       |
 | radiusTopRight    | Border radius for top-right corner                                                                                                                                       | number \| (datum, index, data, column) => number                   | `0`       |
 | radiusBottomRight | Border radius for bottom-right corner                                                                                                                                    | number \| (datum, index, data, column) => number                   | `0`       |
@@ -195,6 +195,8 @@ For more `transform` configurations, please check the [transform](/en/manual/cor
 | shadowOffsetX     | Horizontal distance of shadow from the graphic                                                                                                                           | number \| (datum, index, data, column) => number                   | -         |
 | shadowOffsetY     | Vertical distance of shadow from the graphic                                                                                                                             | number \| (datum, index, data, column) => number                   | -         |
 | cursor            | Mouse cursor style. Same as CSS cursor style, default 'default'.                                                                                                         | number \| (datum, index, data, column) => string                   | 'default' |
+
+The array syntax for `radius` follows the numeric shorthand rules of CSS `border-radius`: `[a]` sets all corners to `a`; `[a, b]` sets top-left/bottom-right to `a` and top-right/bottom-left to `b`; `[a, b, c]` sets top-left to `a`, top-right/bottom-left to `b`, and bottom-right to `c`; `[a, b, c, d]` sets top-left, top-right, bottom-right, and bottom-left in order. Individual corner properties such as `radiusTopLeft` override the corresponding array values.
 
 Try it out
 
