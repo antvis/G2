@@ -425,12 +425,12 @@ chart.render();
 | minWidth               | `interval` 图形柱子的最小宽度，单位为像素                                                                                    | number \| (d, index, data, column) => number                     | `- Infinity`              |      |
 | maxWidth               | `interval` 图形柱子的最大宽度，单位为像素                                                                                    | number \| (d, index, data, column) => number                     | `Infinity`                |      |
 | minHeight              | `interval` 图形柱子的最小高度，单位为像素                                                                                    | number \| (d, index, data, column) => number                     | `- Infinity`              |      |
-| radius                 | `interval` 图形外层矩形的四个圆角大小                                                                                        | number \| (d, index, data, column) => number                     | `0`                       |      |
+| radius                 | `interval` 图形外层矩形的圆角，支持 CSS `border-radius` 风格的数字数组                                                       | number \| number[] \| (d, index, data, column) => number \| number[]       | `0`                       |      |
 | radiusTopLeft          | `interval` 图形外层矩形左上角的圆角                                                                                          | number \| (d, index, data, column) => number                     | `0`                       |      |
 | radiusTopRight         | `interval` 图形外层矩形右上角的圆角                                                                                          | number \| (d, index, data, column) => number                     | `0`                       |      |
 | radiusBottomRight      | `interval` 图形外层矩形右下角的圆角                                                                                          | number \| (d, index, data, column) => number                     | `0`                       |      |
 | radiusBottomLeft       | `interval` 图形外层矩形左下角的圆角                                                                                          | number \| (d, index, data, column) => number                     | `0`                       |      |
-| innerRadius            | `interval` 图形内层矩形的四个圆角大小                                                                                        | number \| (d, index, data, column) => number                     | `0`                       |      |
+| innerRadius            | `interval` 图形内层矩形的圆角，支持 CSS `border-radius` 风格的数字数组                                                       | number \| number[] \| (d, index, data, column) => number \| number[]       | `0`                       |      |
 | innerRadiusTopLeft     | `interval` 图形内层矩形左上角的圆角                                                                                          | number \| (d, index, data, column) => number                     | `0`                       |      |
 | innerRadiusTopRight    | `interval` 图形内层矩形右上角的圆角                                                                                          | number \| (d, index, data, column) => number                     | `0`                       |      |
 | innerRadiusBottomRight | `interval` 图形内层矩形右下角的圆角                                                                                          | number \| (d, index, data, column) => number                     | `0`                       |      |
@@ -453,6 +453,8 @@ chart.render();
 | shadowOffsetY          | 设置阴影距`interval` 图形的垂直距离                                                                                          | number \| (d, index, data, column) => number                     | -                         |      |
 | reverse                | 设置漏斗图、金字塔图的收口方向 （v5.4.8 版本新增）                                                                           | boolean                                                          | `false`                   |      |
 | cursor                 | 鼠标样式。同 css 的鼠标样式。                                                                                                | string \| (d, index, data, column) => string                     | `default`                 |      |
+
+`radius` 和 `innerRadius` 的数组规则与 CSS `border-radius` 的数字简写一致：`[a]` 四角均为 `a`；`[a, b]` 表示左上/右下为 `a`，右上/左下为 `b`；`[a, b, c]` 表示左上为 `a`，右上/左下为 `b`，右下为 `c`；`[a, b, c, d]` 依次对应左上、右上、右下、左下。`radiusTopLeft`、`innerRadiusTopLeft` 等单角配置优先于对应数组。
 
 尝试一下：
 
