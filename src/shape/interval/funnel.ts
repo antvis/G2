@@ -3,7 +3,7 @@ import { Coordinate } from '@antv/coord';
 import { isTranspose } from '../../utils/coordinate';
 import { ShapeComponent as SC, Vector2 } from '../../runtime';
 import { select } from '../../utils/selection';
-import { applyStyle, reorder } from '../utils';
+import { applyStyle, parseRadius, reorder } from '../utils';
 import { createRoundedPath } from '../../utils/path';
 
 export type FunnelOptions = {
@@ -74,20 +74,27 @@ export const Funnel: SC<FunnelOptions> = (options, context) => {
   const {
     adjustPoints = getFunnelPoints,
     radius,
-    radiusTopLeft = radius,
-    radiusTopRight = radius,
-    radiusBottomRight = radius,
-    radiusBottomLeft = radius,
+    radiusTopLeft,
+    radiusTopRight,
+    radiusBottomRight,
+    radiusBottomLeft,
     innerRadius = 0,
-    innerRadiusTopLeft = innerRadius,
-    innerRadiusTopRight = innerRadius,
-    innerRadiusBottomRight = innerRadius,
-    innerRadiusBottomLeft = innerRadius,
+    innerRadiusTopLeft,
+    innerRadiusTopRight,
+    innerRadiusBottomRight,
+    innerRadiusBottomLeft,
     first = true,
     last = true,
     ...style
   } = options;
   const { coordinate, document } = context;
+  const parsedRadius = radius === undefined ? [] : parseRadius(radius);
+  const parsedInnerRadius = parseRadius(innerRadius);
+  const innerTopLeft = innerRadiusTopLeft ?? parsedInnerRadius[0];
+  const innerTopRight = innerRadiusTopRight ?? parsedInnerRadius[1];
+  const innerBottomRight = innerRadiusBottomRight ?? parsedInnerRadius[2];
+  const innerBottomLeft = innerRadiusBottomLeft ?? parsedInnerRadius[3];
+
   return (points, value, defaults, point2d) => {
     const { index } = value;
     const { color: defaultColor, ...rest } = defaults;
@@ -104,12 +111,16 @@ export const Funnel: SC<FunnelOptions> = (options, context) => {
     const [p0, p1, p2, p3] = tpShape ? reorder(funnelPoints) : funnelPoints;
     const { color = defaultColor, opacity } = value;
     const standardDirRadius: [number, number, number, number] = [
-      first ? radiusTopLeft ?? innerRadiusTopLeft : innerRadiusTopLeft,
-      first ? radiusTopRight ?? innerRadiusTopRight : innerRadiusTopRight,
+      first ? radiusTopLeft ?? parsedRadius[0] ?? innerTopLeft : innerTopLeft,
+      first
+        ? radiusTopRight ?? parsedRadius[1] ?? innerTopRight
+        : innerTopRight,
       last
-        ? radiusBottomRight ?? innerRadiusBottomRight
-        : innerRadiusBottomRight,
-      last ? radiusBottomLeft ?? innerRadiusBottomLeft : innerRadiusBottomLeft,
+        ? radiusBottomRight ?? parsedRadius[2] ?? innerBottomRight
+        : innerBottomRight,
+      last
+        ? radiusBottomLeft ?? parsedRadius[3] ?? innerBottomLeft
+        : innerBottomLeft,
     ];
 
     const path = standardDirRadius.find((r) => r > 0)

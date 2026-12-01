@@ -18,6 +18,24 @@ export function applyStyle(
   }
 }
 
+// Expand CSS-like radius shorthand to [topLeft, topRight, bottomRight, bottomLeft].
+export function parseRadius(
+  radius: number | number[] = 0,
+): [number, number, number, number] {
+  if (typeof radius === 'number') return [radius, radius, radius, radius];
+  if (Array.isArray(radius)) {
+    const [
+      topLeft = 0,
+      topRight = topLeft,
+      bottomRight = topLeft,
+      bottomLeft = topRight,
+    ] = radius;
+    return [topLeft, topRight, bottomRight, bottomLeft];
+  }
+  // If the input is not a number or an array, return default values.
+  return [0, 0, 0, 0];
+}
+
 /**
  * Draw polygon path with points.
  * @param path

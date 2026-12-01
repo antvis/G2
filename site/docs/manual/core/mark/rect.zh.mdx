@@ -174,7 +174,7 @@ chart.render();
 
 | 属性              | 描述                                                                                                          | 类型                                                               | 默认值    |
 | ----------------- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | --------- |
-| radius            | 矩形的四个圆角大小                                                                                            | number \| (datum, index, data, column) => number                   | `0`       |
+| radius            | 矩形的圆角，支持 CSS `border-radius` 风格的数字数组                                                                       | number \| number[] \| (datum, index, data, column) => number \| number[]          | `0`       |
 | radiusTopLeft     | 左上角的圆角                                                                                                  | number \| (datum, index, data, column) => number                   | `0`       |
 | radiusTopRight    | 右上角的圆角                                                                                                  | number \| (datum, index, data, column) => number                   | `0`       |
 | radiusBottomRight | 右下角的圆角                                                                                                  | number \| (datum, index, data, column) => number                   | `0`       |
@@ -196,6 +196,8 @@ chart.render();
 | shadowOffsetX     | 设置阴影距图形的水平距离                                                                                      | number \| (datum, index, data, column) => number                   | -         |
 | shadowOffsetY     | 设置阴影距图形的垂直距离                                                                                      | number \| (datum, index, data, column) => number                   | -         |
 | cursor            | 鼠标样式。同 css 的鼠标样式，默认 'default'。                                                                 | number \| (datum, index, data, column) => string                   | 'default' |
+
+`radius` 的数组规则与 CSS `border-radius` 的数字简写一致：`[a]` 四角均为 `a`；`[a, b]` 表示左上/右下为 `a`，右上/左下为 `b`；`[a, b, c]` 表示左上为 `a`，右上/左下为 `b`，右下为 `c`；`[a, b, c, d]` 依次对应左上、右上、右下、左下。`radiusTopLeft` 等单角配置优先于数组。
 
 尝试一下
 
