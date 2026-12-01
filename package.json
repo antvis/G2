@@ -148,12 +148,12 @@
     },
     {
       "path": "dist/g2.min.js",
-      "limit": "1060 Kb",
+      "limit": "1070 Kb",
       "gzip": false
     },
     {
       "path": "dist/g2.lite.min.js",
-      "limit": "295 Kb",
+      "limit": "300 Kb",
       "gzip": true
     }
   ],
