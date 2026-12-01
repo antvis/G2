@@ -54,8 +54,8 @@ export function lttb(
       // Calculate triangle area over three buckets.
       area =
         Math.abs(
-          (pointA[0] - avgX) * (x(frameStart) - pointA[1]) -
-            (pointA[0] - y(frameStart)) * (avgY - pointA[0]),
+          (pointA[0] - avgX) * (y(frameStart) - pointA[1]) -
+            (pointA[0] - x(frameStart)) * (avgY - pointA[1]),
         ) * 0.5;
       if (area > maxArea) {
         maxArea = area;
