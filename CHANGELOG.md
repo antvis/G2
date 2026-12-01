@@ -1,3 +1,31 @@
+## [5.4.9](https://github.com/antvis/g2/compare/v5.4.8...v5.4.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* **axis:** keep significant digits of small tick values in prettyNumber ([#8591](https://github.com/antvis/g2/issues/8591)) ([3c36eef](https://github.com/antvis/g2/commit/3c36eefd2a15dd8b8603e8b545f1eb001c9ac0b5))
+* dualaxes brushfilter change y axis ([#7284](https://github.com/antvis/g2/issues/7284)) ([a8ea018](https://github.com/antvis/g2/commit/a8ea0180224eff36947bc1ab9c9ca0d98cf0028d))
+* gauge axis radius render error ([#7302](https://github.com/antvis/g2/issues/7302)) ([00327db](https://github.com/antvis/g2/commit/00327db60af699a3d0a51f50853a7b16a9aeae7b))
+* **interaction:** replay complete categorical brush selections ([#8577](https://github.com/antvis/g2/issues/8577)) ([8b2c4f6](https://github.com/antvis/g2/commit/8b2c4f662987581f0c6bb57d2ac5bc5bf028081d))
+* **interaction:** reuse and release series brush clip paths ([#8575](https://github.com/antvis/g2/issues/8575)) ([a5a1663](https://github.com/antvis/g2/commit/a5a16639b55bc3170345d34f7ef6b0006e9e631a))
+* legend marker shapes don't match chart when only `shape` channel is encoded ([#7304](https://github.com/antvis/g2/issues/7304)) ([9fb848d](https://github.com/antvis/g2/commit/9fb848d2c49f1471f7cd32f342a53eb46ab85c13)), closes [#7286](https://github.com/antvis/g2/issues/7286)
+* null become unexpected 1 ([#7269](https://github.com/antvis/g2/issues/7269)) ([e58f72b](https://github.com/antvis/g2/commit/e58f72b19aa47834423d55cb16c8d9df634424ba))
+* pass labels to label callbacks ([#7268](https://github.com/antvis/g2/issues/7268)) ([6380350](https://github.com/antvis/g2/commit/638035027f7db0dfce9c8df6dbc627372b6d0c6f))
+* preserve axis label transforms when filtering with slider ([#8565](https://github.com/antvis/g2/issues/8565)) ([5721df0](https://github.com/antvis/g2/commit/5721df055aa469155eb51dc2197861305fd6c51d))
+* remove auto transform column ([#7301](https://github.com/antvis/g2/issues/7301)) ([86ac990](https://github.com/antvis/g2/commit/86ac99059dddce13c8d7285c6491b7d9b4c2d56b))
+* **site:** stack histogram segments and preserve tooltip counts ([#8590](https://github.com/antvis/g2/issues/8590)) ([be76b2a](https://github.com/antvis/g2/commit/be76b2aaa636cfe94bb64afe6f8198396b05a02e))
+
+
+### Features
+
+* add channel to tooltip item ([#7099](https://github.com/antvis/g2/issues/7099)) ([4ef60b6](https://github.com/antvis/g2/commit/4ef60b61d0ab3bfcecc03d34bdebdf8b7893e49c))
+* add support for column-major data format and related functionality ([#7274](https://github.com/antvis/g2/issues/7274)) ([45ce449](https://github.com/antvis/g2/commit/45ce44965c95ddbfb2a03c1a2496e531b87f25f3))
+* create rounded path ([#7258](https://github.com/antvis/g2/issues/7258)) ([4d4eabb](https://github.com/antvis/g2/commit/4d4eabbd9706fb96d9c7b4041d9e172d3ef3b7a8))
+* migrate site to astro theme antv ([#8567](https://github.com/antvis/g2/issues/8567)) ([e9f00d3](https://github.com/antvis/g2/commit/e9f00d34e250b2dad393025204ce7088e890ed50)), closes [#8519](https://github.com/antvis/g2/issues/8519)
+* update dumi-theme-antv to ^0.8.2 ([#7281](https://github.com/antvis/g2/issues/7281)) ([3d85bdf](https://github.com/antvis/g2/commit/3d85bdf5a760fa525070b5fe4837d5797d849e15))
+
+
+
 ## [5.4.8](https://github.com/antvis/g2/compare/v5.4.7...v5.4.8) (2026-01-05)
 
 
