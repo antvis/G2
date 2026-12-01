@@ -4,7 +4,13 @@ import { isPolar, isHelix, isTranspose } from '../../utils/coordinate';
 import { select } from '../../utils/selection';
 import { sub } from '../../utils/vector';
 import { clamp } from '../../utils/number';
-import { applyStyle, getArcObject, reorder, toOpacityKey } from '../utils';
+import {
+  applyStyle,
+  getArcObject,
+  parseRadius,
+  reorder,
+  toOpacityKey,
+} from '../utils';
 
 export type ColorOptions = {
   colorAttribute: 'fill' | 'stroke';
@@ -40,15 +46,16 @@ export function rect(
     insetTop = inset,
     insetRight = inset,
     insetBottom = inset,
-    radiusBottomLeft = radius,
-    radiusBottomRight = radius,
-    radiusTopLeft = radius,
-    radiusTopRight = radius,
+    radiusBottomLeft,
+    radiusBottomRight,
+    radiusTopLeft,
+    radiusTopRight,
     minWidth = -Infinity,
     maxWidth = Infinity,
     minHeight = -Infinity,
     ...rest
   } = style;
+  const [topLeft, topRight, bottomRight, bottomLeft] = parseRadius(radius);
   if (!isPolar(coordinate) && !isHelix(coordinate)) {
     const tpShape = !!isTranspose(coordinate);
 
@@ -83,10 +90,10 @@ export function rect(
       .style('width', clampWidth)
       .style('height', clampHeight)
       .style('radius', [
-        radiusTopLeft,
-        radiusTopRight,
-        radiusBottomRight,
-        radiusBottomLeft,
+        radiusTopLeft ?? topLeft,
+        radiusTopRight ?? topRight,
+        radiusBottomRight ?? bottomRight,
+        radiusBottomLeft ?? bottomLeft,
       ])
       .call(applyStyle, rest)
       .node();
@@ -97,7 +104,7 @@ export function rect(
   const center = coordinate.getCenter() as Vector2;
   const arcObject = getArcObject(coordinate, points, [y, y1]);
   const path = arc()
-    .cornerRadius(radius as number)
+    .cornerRadius(topLeft)
     .padAngle((inset * Math.PI) / 180);
 
   return select(document.createElement('path', {}))
@@ -138,15 +145,15 @@ export const Color: SC<ColorOptions> = (options, context) => {
     const {
       stroke,
       radius = defaultRadius,
-      radiusTopLeft = radius,
-      radiusTopRight = radius,
-      radiusBottomRight = radius,
-      radiusBottomLeft = radius,
+      radiusTopLeft,
+      radiusTopRight,
+      radiusBottomRight,
+      radiusBottomLeft,
       innerRadius = 0,
-      innerRadiusTopLeft = innerRadius,
-      innerRadiusTopRight = innerRadius,
-      innerRadiusBottomRight = innerRadius,
-      innerRadiusBottomLeft = innerRadius,
+      innerRadiusTopLeft,
+      innerRadiusTopRight,
+      innerRadiusBottomRight,
+      innerRadiusBottomLeft,
       lineWidth = colorAttribute === 'stroke' || stroke ? defaultLineWidth : 0,
       inset = 0,
       insetLeft = inset,
@@ -160,13 +167,21 @@ export const Color: SC<ColorOptions> = (options, context) => {
     } = style;
     const { color = defaultColor, opacity } = value;
 
+    const [topLeft, topRight, bottomRight, bottomLeft] = parseRadius(radius);
+    const [innerTopLeft, innerTopRight, innerBottomRight, innerBottomLeft] =
+      parseRadius(innerRadius);
+
     // Extended style, which is not supported by native g shape,
     // should apply at first.
     const standardDirRadius = [
-      first ? radiusTopLeft : innerRadiusTopLeft,
-      first ? radiusTopRight : innerRadiusTopRight,
-      last ? radiusBottomRight : innerRadiusBottomRight,
-      last ? radiusBottomLeft : innerRadiusBottomLeft,
+      first ? radiusTopLeft ?? topLeft : innerRadiusTopLeft ?? innerTopLeft,
+      first ? radiusTopRight ?? topRight : innerRadiusTopRight ?? innerTopRight,
+      last
+        ? radiusBottomRight ?? bottomRight
+        : innerRadiusBottomRight ?? innerBottomRight,
+      last
+        ? radiusBottomLeft ?? bottomLeft
+        : innerRadiusBottomLeft ?? innerBottomLeft,
     ];
     const standardDir = [
       'radiusTopLeft',
