@@ -8,7 +8,7 @@ import {
   sum,
 } from '@antv/vendor/d3-array';
 import { measureTextWidth } from '@antv/component';
-import { deepMix, head, last, get } from '@antv/util';
+import { deepMix, head, last, get, upperFirst } from '@antv/util';
 import { isParallel, isPolar, isRadar, radiusOf } from '../utils/coordinate';
 import { capitalizeFirst, defined } from '../utils/helper';
 import { divide } from '../utils/array';
@@ -200,36 +200,58 @@ export function computeLayout(
     !isPolarOptions(options.coordinates) &&
     !isRadarOptions(options.coordinates)
   ) {
-    const style = styleOf(axisY, axisY.position, theme);
-    const hasCustomLabels = Object.entries(style).some(
-      ([key, value]) => key.startsWith('label') && typeof value === 'function',
+    const scale = createScale(axisY, library);
+    // The axis renderer applies the theme style of the axis channel, such as
+    // theme.axisY, after the position style, so labels it hides are not
+    // measured here either.
+    const { name } = scale.getOptions();
+    const positionKey = `axis${capitalizeFirst(axisY.position)}`;
+    const channelStyle = name ? theme[`axis${upperFirst(name)}`] : undefined;
+    const style = styleOf(
+      axisY,
+      axisY.position,
+      channelStyle
+        ? {
+            ...theme,
+            [positionKey]: deepMix({}, theme[positionKey], channelStyle),
+          }
+        : theme,
     );
-    if (
-      style.label !== false &&
-      style.label !== null &&
-      style.labelFormatter == null &&
-      style.tickFilter == null &&
-      style.labelTransform == null &&
-      !hasCustomLabels
-    ) {
-      const scale = createScale(axisY, library);
+    // labelFilter and callback label styles receive different arguments in
+    // the axis renderer, so those labels cannot be measured here.
+    const hasLabelCallbacks = Object.entries(style).some(
+      ([key, value]) =>
+        key.startsWith('label') &&
+        key !== 'labelFormatter' &&
+        typeof value === 'function',
+    );
+    // The renderer reads showLabel directly, so a theme can hide labels
+    // through it as well as through label.
+    const showLabel = style.showLabel !== false && style.showLabel !== null;
+    if (showLabel && style.labelTransform == null && !hasLabelCallbacks) {
+      // Only the labels that pass tickFilter are measured, after
+      // labelFormatter, so pair each box with the same filtered ticks.
       const boxes = computeLabelsBBox(style, scale) || [];
-      const ticks = scale.getTicks
+      const allTicks = scale.getTicks
         ? scale.getTicks()
         : scale.getOptions().domain;
+      const ticks = style.tickFilter
+        ? allTicks.filter(style.tickFilter)
+        : allTicks;
       const overflow =
         max(ticks, (tick, i) => {
           const y = scale.map(tick);
-          if (y <= 0 || y > 1 || !boxes[i]) return 0;
+          // y is 0 at the top of the plot and 1 at the bottom.
+          if (y < 0 || y >= 1 || !boxes[i]) return 0;
           // Increasing top padding also reduces the plot height. A tick at y
-          // therefore moves by only y times the padding increase.
+          // therefore moves down by only (1 - y) times the padding increase.
           return (
             (boxes[i].height / 2 -
-              (1 - y) * (ih - insetTop - insetBottom) -
+              y * (ih - insetTop - insetBottom) -
               marginTop -
               pt -
               insetTop) /
-            y
+            (1 - y)
           );
         }) || 0;
       if (overflow > 0) {

@@ -10,12 +10,15 @@ async function renderChart({
   fontSize = 12,
   paddingTop = undefined,
   position = 'left',
-  label = true,
+  label = undefined,
   tickFilter = undefined,
   labelTransform = undefined,
   chartHeight = height,
   insetTop = 0,
   insetBottom = 0,
+  labelFormatter = undefined,
+  labelFilter = undefined,
+  theme = undefined,
 }: {
   margin?: number;
   fontSize?: number;
@@ -27,6 +30,9 @@ async function renderChart({
   chartHeight?: number;
   insetTop?: number;
   insetBottom?: number;
+  labelFormatter?: (value: number) => string;
+  labelFilter?: (value: number) => boolean;
+  theme?: Record<string, any>;
 } = {}) {
   const canvas = createNodeGCanvas(width, chartHeight);
   const chart = new Chart({
@@ -39,6 +45,7 @@ async function renderChart({
     insetTop,
     insetBottom,
   });
+  if (theme) chart.theme(theme);
   chart
     .data(values.map((value, i) => ({ year: `${1991 + i}`, value })))
     .encode('x', 'year')
@@ -51,6 +58,8 @@ async function renderChart({
       label,
       tickFilter,
       labelTransform,
+      labelFormatter,
+      labelFilter,
     });
   chart.line();
   chart.point().style('fill', 'white').tooltip(false);
@@ -135,6 +144,18 @@ describe('automatic padding for vertical axis labels', () => {
       name: 'filtered upper tick',
       axis: { tickFilter: (value: number) => value !== 14 },
     },
+    {
+      name: 'labels hidden by the axisY theme',
+      axis: { theme: { axisY: { label: false } } },
+    },
+    {
+      name: 'labels hidden by showLabel in the axisLeft theme',
+      axis: { theme: { axisLeft: { showLabel: false } } },
+    },
+    {
+      name: 'labels hidden by labelFilter',
+      axis: { labelFilter: (value: number) => value !== 14 },
+    },
   ])('does not add space for $name', async ({ name, axis }) => {
     const auto = await renderChart(axis);
     const fixed = await renderChart({ ...axis, paddingTop: 0 });
@@ -151,6 +172,25 @@ describe('automatic padding for vertical axis labels', () => {
     );
     auto.chart.destroy();
     fixed.chart.destroy();
+  });
+
+  it.each([
+    {
+      name: 'the bottom tick is filtered out',
+      axis: { tickFilter: (value: number) => value !== 0 },
+      text: '14',
+    },
+    {
+      name: 'labels are formatted',
+      axis: { labelFormatter: (value: number) => `${value} kg` },
+      text: '14 kg',
+    },
+  ])('keeps the top label in view when $name', async ({ axis, text }) => {
+    const { chart, labels } = await renderChart(axis);
+    const endpoint = labels.find((label) => label.style.text === text);
+    expect(endpoint).toBeDefined();
+    expect(endpoint.getBounds().min[1]).toBeGreaterThanOrEqual(0);
+    chart.destroy();
   });
 
   it.each([
