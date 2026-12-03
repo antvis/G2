@@ -8,7 +8,7 @@ import {
   sum,
 } from '@antv/vendor/d3-array';
 import { measureTextWidth } from '@antv/component';
-import { deepMix, head, last, get } from '@antv/util';
+import { deepMix, head, last, get, upperFirst } from '@antv/util';
 import { isParallel, isPolar, isRadar, radiusOf } from '../utils/coordinate';
 import { capitalizeFirst, defined } from '../utils/helper';
 import { divide } from '../utils/array';
@@ -168,8 +168,106 @@ export function computeLayout(
   );
   const { paddingTop: pt0, paddingBottom: pb0 } = verticalPadding;
   const viewHeight = height - marginBottom - marginTop;
-  const [pb, pt] = maybeClamp(viewHeight, paddingBottom, paddingTop, pb0, pt0);
-  const ih = viewHeight - pb - pt;
+  const [pb, initialPt] = maybeClamp(
+    viewHeight,
+    paddingBottom,
+    paddingTop,
+    pb0,
+    pt0,
+  );
+  let pt = initialPt;
+  let ih = viewHeight - pb - pt;
+
+  // Reserve the space above a single, ordinary vertical linear axis when
+  // automatic top padding and zero top margin would clip its labels.
+  const axesY = components.filter(
+    ({ type, position }) =>
+      type === 'axisY' && (position === 'left' || position === 'right'),
+  );
+  const axisY = axesY.length === 1 ? axesY[0] : undefined;
+  const axisScales =
+    axisY?.scales?.filter(
+      ({ type }) => type !== 'constant' && type !== 'identity',
+    ) ?? [];
+  if (
+    axisY &&
+    axisScales.length === 1 &&
+    axisScales[0].type === 'linear' &&
+    paddingTop === 'auto' &&
+    marginTop === 0 &&
+    ih > 0 &&
+    !isTranspose &&
+    !isPolarOptions(options.coordinates) &&
+    !isRadarOptions(options.coordinates)
+  ) {
+    const scale = createScale(axisY, library);
+    // The axis renderer applies the theme style of the axis channel, such as
+    // theme.axisY, after the position style, so labels it hides are not
+    // measured here either.
+    const { name } = scale.getOptions();
+    const positionKey = `axis${capitalizeFirst(axisY.position)}`;
+    const channelStyle = name ? theme[`axis${upperFirst(name)}`] : undefined;
+    const style = styleOf(
+      axisY,
+      axisY.position,
+      channelStyle
+        ? {
+            ...theme,
+            [positionKey]: deepMix({}, theme[positionKey], channelStyle),
+          }
+        : theme,
+    );
+    // labelFilter and callback label styles receive different arguments in
+    // the axis renderer, so those labels cannot be measured here.
+    const hasLabelCallbacks = Object.entries(style).some(
+      ([key, value]) =>
+        key.startsWith('label') &&
+        key !== 'labelFormatter' &&
+        typeof value === 'function',
+    );
+    // The renderer reads showLabel directly, so a theme can hide labels
+    // through it as well as through label.
+    const showLabel = style.showLabel !== false && style.showLabel !== null;
+    if (showLabel && style.labelTransform == null && !hasLabelCallbacks) {
+      // Only the labels that pass tickFilter are measured, after
+      // labelFormatter, so pair each box with the same filtered ticks.
+      const boxes = computeLabelsBBox(style, scale) || [];
+      const allTicks = scale.getTicks
+        ? scale.getTicks()
+        : scale.getOptions().domain;
+      const ticks = style.tickFilter
+        ? allTicks.filter(style.tickFilter)
+        : allTicks;
+      const overflow =
+        max(ticks, (tick, i) => {
+          const y = scale.map(tick);
+          // y is 0 at the top of the plot and 1 at the bottom.
+          if (y < 0 || y >= 1 || !boxes[i]) return 0;
+          // Increasing top padding also reduces the plot height. A tick at y
+          // therefore moves down by only (1 - y) times the padding increase.
+          return (
+            (boxes[i].height / 2 -
+              y * (ih - insetTop - insetBottom) -
+              marginTop -
+              pt -
+              insetTop) /
+            (1 - y)
+          );
+        }) || 0;
+      if (overflow > 0) {
+        // Keep the same minimum content ratio as maybeClamp, accounting for
+        // insets that are subtracted from the coordinate's drawing height.
+        const minimumHeight =
+          viewHeight * MIN_CONTENT_RATIO +
+          Math.max(0, insetTop) +
+          Math.max(0, insetBottom);
+        const availableHeight = Math.max(0, ih - minimumHeight);
+        const adjustment = Math.min(overflow, availableHeight);
+        pt += adjustment;
+        ih -= adjustment;
+      }
+    }
+  }
 
   // Adjust paddingLeft and paddingRight for axisX when they are 'auto' and not specified by user.
   if (size && !isTranspose && !labelTransform) {
