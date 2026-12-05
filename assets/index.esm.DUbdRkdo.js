@@ -1,0 +1,1 @@
+export{t as Plugin}from"./index.esm.Bu2nK8RJ.js";
