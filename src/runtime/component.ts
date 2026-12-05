@@ -403,6 +403,13 @@ function angleOf(coordinates: G2CoordinateOptions[]) {
     const { startAngle, endAngle } = getPolarOptions(lastPolar);
     return [startAngle, endAngle];
   }
+  // Radar forwards its angle options to polar, but is a coordinate type of its own.
+  const radar = coordOf(coordinates, 'radar');
+  if (radar.length) {
+    const lastRadar = radar[radar.length - 1] as PolarOptions;
+    const { startAngle, endAngle } = getPolarOptions(lastRadar);
+    return [startAngle, endAngle];
+  }
   const radial = coordOf(coordinates, 'radial') as RadialOptions[];
   if (radial.length) {
     const lastRadial = radial[radial.length - 1];
