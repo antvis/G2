@@ -77,7 +77,7 @@ chart.render();
 
 | 属性  | 描述                                  | 类型                                 | 默认值                               | 必选 |
 | ----- | ------------------------------------- | ------------------------------------ | ------------------------------------ | ---- |
-| y     | 定义数据字段到 Y 轴视觉位置的映射规则 | [scale](/zh/manual/core/scale/overview/) | `{domain: [0, percent ? 1 : total]}` |      |
+| y     | 定义数据字段到 Y 轴视觉位置的映射规则 | [scale](/zh/manual/core/scale/overview/) | `{domain: [0, typeof percent === 'number' ? 1 : total]}` |      |
 | color | 定义仪表盘刻度颜色的映射规则          | [scale](/zh/manual/core/scale/overview/) | `{range: ['#30BF78', '#D0D0D0']}`    |      |
 
 #### color
