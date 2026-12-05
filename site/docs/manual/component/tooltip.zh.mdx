@@ -369,6 +369,7 @@ chart.options({
 | sort          | item 排序器                                                                                                       | `(d: TooltipItemValue) => any`                                                                                         | -                              |                      |
 | trailing      | 是否在时间间隔结束的时候更新提示信息                                                                              | `boolean`                                                                                                              | `false`                        |                      |
 | wait          | 提示信息更新的时间间隔，单位为毫秒                                                                                | `number`                                                                                                               | `50`                           |                      |
+| trigger       | 触发方式：`'plot'` 选择最近的元素，`'element'` 仅在元素上触发，详见 [设置触发方式](#设置触发方式)                 | `'plot' \| 'element'`                                                                                                  | `'plot'`                       |                      |
 | clickLock          | 鼠标点击后锁定 tooltip   | `boolean`          | `false`|    |
 | disableAutoHide  | 是否禁用默认的 tooltip 自动隐藏行为 | `boolean` | `false` | |
 
@@ -819,6 +820,36 @@ chart.emit('tooltip:hide');
 chart.emit('tooltip:disable'); // 禁用 tooltip
 chart.emit('tooltip:enable'); // 启用交互
 ```
+
+### 设置触发方式
+
+默认值 `'plot'` 表示由鼠标在绘图区中的位置触发 tooltip：柱状图和系列 tooltip（比如多条折线）会选中离鼠标最近的元素，所以鼠标移到柱子上方的空白处时也会显示提示信息。
+
+如果只希望鼠标悬停在图形元素上时才显示，可以将 `trigger` 设置为 `'element'`：
+
+```js
+chart.options({
+  type: 'interval',
+  data: [
+    { category: 'A', type: 'x', value: 30 },
+    { category: 'A', type: 'y', value: 20 },
+    { category: 'B', type: 'x', value: 10 },
+    { category: 'B', type: 'y', value: 10 },
+    { category: 'C', type: 'x', value: 5 },
+    { category: 'C', type: 'y', value: 5 },
+  ],
+  encode: { x: 'category', y: 'value', color: 'type' },
+  transform: [{ type: 'stackY' }],
+  interaction: {
+    tooltip: {
+      // 只有鼠标悬停在柱子上时才显示提示信息
+      trigger: 'element',
+    },
+  },
+});
+```
+
+饼图等本来就只在元素上触发 tooltip 的图表不受该配置的影响。
 
 ### 设置十字辅助线
 

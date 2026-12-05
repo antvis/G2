@@ -372,6 +372,7 @@ When configuring `tooltip.items` for composite charts, you need to configure nod
 | sort          | Item sorter                                                                                                              | `(d: TooltipItemValue) => any`                                                                                         | -                             |                              |
 | trailing      | Whether to update tooltip at the end of time interval                                                                    | `boolean`                                                                                                              | `false`                       |                              |
 | wait          | Time interval for tooltip update in milliseconds                                                                         | `number`                                                                                                               | `50`                          |                              |
+| trigger       | `'plot'` selects the nearest element, `'element'` only the element under the pointer. See [Set Trigger](#set-trigger)    | `'plot' \| 'element'`                                                                                                  | `'plot'`                      |                              |
 | clickLock          | The tooltip is locked after a mouse click.   | `boolean`          | `false`|    |
 | disableAutoHide  | Whether to disable the default tooltip auto-hide behavior. | `boolean` | `false` |    |
 
@@ -824,6 +825,36 @@ chart.emit('tooltip:hide');
 chart.emit('tooltip:disable'); // Disable tooltip
 chart.emit('tooltip:enable'); // Enable interaction
 ```
+
+### Set Trigger
+
+The default, `'plot'`, triggers the tooltip by the position of the pointer in the plot. Bar charts and series tooltips (such as several lines) select the element nearest to the pointer, so the tooltip also shows over the blank area above a bar.
+
+To show the tooltip only while the pointer is over an element, set `trigger` to `'element'`:
+
+```js
+chart.options({
+  type: 'interval',
+  data: [
+    { category: 'A', type: 'x', value: 30 },
+    { category: 'A', type: 'y', value: 20 },
+    { category: 'B', type: 'x', value: 10 },
+    { category: 'B', type: 'y', value: 10 },
+    { category: 'C', type: 'x', value: 5 },
+    { category: 'C', type: 'y', value: 5 },
+  ],
+  encode: { x: 'category', y: 'value', color: 'type' },
+  transform: [{ type: 'stackY' }],
+  interaction: {
+    tooltip: {
+      // Show the tooltip only while the pointer is over a bar
+      trigger: 'element',
+    },
+  },
+});
+```
+
+Charts which only trigger the tooltip over an element either way, such as a pie chart, are not affected by this option.
 
 ### Set Crosshairs
 

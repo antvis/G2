@@ -215,6 +215,13 @@ export type TooltipInteraction = {
   enterable?: boolean;
   sort?: (d: TooltipItemValue) => any;
   filter?: (d: TooltipItemValue) => any;
+  /**
+   * What triggers the tooltip.
+   * - `plot`: (default) the position of the pointer in the plot, so the
+   *   element nearest to the pointer is selected.
+   * - `element`: the pointer must be over an element of the mark.
+   */
+  trigger?: 'plot' | 'element';
   render?: (
     event, // @todo
     options: { title: 'string'; items: TooltipItemValue[] },
