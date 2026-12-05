@@ -631,6 +631,20 @@ function findNearestElementIndex(scale, abstractX): number {
   return abstractX > 0.5 ? adjustedRange.length - 1 : 0;
 }
 
+function isElement(node: DisplayObject) {
+  return !!node.classList?.includes('element');
+}
+
+/**
+ * Whether the pointer is over an element of the mark.
+ * Events without a target, which are emitted by `chart.emit`, count as well.
+ */
+function isOverElement(event): boolean {
+  const { target } = event;
+  if (!target) return true;
+  return !!maybeRoot(target, isElement);
+}
+
 /**
  * Finds a single element based on the mouse event in a non-series context (e.g., single item tooltip).
  * @param root - The root display object of the chart.
@@ -639,6 +653,7 @@ function findNearestElementIndex(scale, abstractX): number {
  * @param coordinate - The coordinate system of the chart (e.g., Cartesian, polar).
  * @param scale - The scale configurations (e.g., x, series scales).
  * @param shared - Whether the tooltip is shared among multiple elements (e.g., grouped bars).
+ * @param trigger - `plot` (default) selects the element nearest to the pointer, `element` only the one under the pointer.
  * @returns The matched display object or `undefined` if no element is found.
  * @description
  * - Handles bar charts by sorting elements and using bisector search for efficient lookup.
@@ -652,6 +667,7 @@ export function findSingleElement({
   coordinate,
   scale,
   shared,
+  trigger = 'plot',
 }): DisplayObject | undefined {
   const inInterval = (d) => d.markType === 'interval';
   const inAnnotation = (d) => ANNOTATION_MARKS.includes(d.markType);
@@ -696,6 +712,8 @@ export function findSingleElement({
 
   const element = isBar
     ? (event) => {
+        // Only the element under the pointer can trigger the tooltip.
+        if (trigger === 'element') return findElementByTarget(event);
         const mouse = mousePosition(root, event);
         if (!mouse) return;
         const [abstractX] = coordinate.invert(mouse);
@@ -959,6 +977,7 @@ export function seriesTooltip(
     css = {},
     clickLock = false,
     disableAutoHide = false,
+    trigger = 'plot',
     ...rest
   }: Record<string, any>,
 ) {
@@ -979,6 +998,11 @@ export function seriesTooltip(
       if (clickLock && root.getAttribute(LOCKED_SYMBOL)) return;
       const mouse = mousePosition(root, event);
       if (!mouse) return;
+      // Only the element under the pointer can trigger the tooltip.
+      if (trigger === 'element' && !isOverElement(event)) {
+        hide(event);
+        return;
+      }
       const bbox = bboxOf(root);
       const x = bbox.min[0];
       const y = bbox.min[1];
@@ -1233,6 +1257,7 @@ export function tooltip(
     css = {},
     clickLock = false,
     disableAutoHide = false,
+    trigger = 'plot',
   }: Record<string, any>,
 ) {
   const elements = elementsof(root);
@@ -1247,6 +1272,7 @@ export function tooltip(
         coordinate,
         scale,
         shared,
+        trigger,
       });
       if (!element) {
         if (!disableAutoHide) {
