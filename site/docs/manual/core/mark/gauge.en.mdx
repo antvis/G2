@@ -76,7 +76,7 @@ For more `encode` configuration, you can check the [encode](/en/manual/core/enco
 
 | Property | Description                                                          | Type                                    | Default                              | Required |
 | -------- | -------------------------------------------------------------------- | --------------------------------------- | ------------------------------------ | -------- |
-| y        | Define the mapping rules from data fields to Y-axis visual positions | [scale](/en/manual/core/scale/overview/) | `{domain: [0, percent ? 1 : total]}` |          |
+| y        | Define the mapping rules from data fields to Y-axis visual positions | [scale](/en/manual/core/scale/overview/) | `{domain: [0, typeof percent === 'number' ? 1 : total]}` |          |
 | color    | Define the color mapping rules for gauge scales                      | [scale](/en/manual/core/scale/overview/) | `{range: ['#30BF78', '#D0D0D0']}`    |          |
 
 #### color

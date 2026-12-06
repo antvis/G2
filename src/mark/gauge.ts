@@ -157,8 +157,9 @@ function dataTransform(data: GaugeData, scale) {
     percent,
     thresholds = [],
   } = getGaugeData(data);
-  const _target = percent || target;
-  const _total = percent ? 1 : total;
+  const hasPercent = isNumber(percent);
+  const _target = hasPercent ? percent : target;
+  const _total = hasPercent ? 1 : total;
   const newScale = {
     y: {
       domain: [0, _total],
