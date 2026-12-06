@@ -1,0 +1,1 @@
+export{t as threedlib}from"./esm.7TTh_p5w.js";

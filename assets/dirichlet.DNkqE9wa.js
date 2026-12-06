@@ -1,0 +1,1 @@
+import{t as e}from"./dirichlet.DGCjmSTq.js";export default e();
