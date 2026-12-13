@@ -128,15 +128,29 @@ export function collectScales(states: G2MarkState[], options: G2View) {
         // Merged with exist scales if is not independent.
         const { guide } = scale;
         const guide1 = typeof guide === 'boolean' ? {} : guide;
-        scale.guide = deepMix({}, guide1, component);
+        let normalizedComponent = component;
+        if (Array.isArray(component.title)) {
+          normalizedComponent = {
+            ...component,
+            title: component.title.join(', '),
+          };
+        } else if (component.title === true) {
+          const defaultTitle = Array.isArray(guide1?.title)
+            ? guide1.title.join(', ')
+            : scale.field;
+          normalizedComponent = { ...component, title: defaultTitle };
+        }
+        scale.guide = deepMix({}, guide1, normalizedComponent);
         Object.assign(scale, staticScale);
       } else {
         // Append new scales without exit scales or independent.
+        const guide = omit(component, NONE_STATIC_KEYS);
+        if (Array.isArray(guide.title)) guide.title = guide.title.join(', ');
         const options1 = {
           ...staticScale,
           expectedDomain: staticScale.domain,
           name: channel,
-          guide: omit(component, NONE_STATIC_KEYS),
+          guide,
         };
         scales.push(options1);
       }

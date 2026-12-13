@@ -34,7 +34,7 @@ export type LegendCategoryOptions = {
   layout?: FlexLayout;
   orientation?: GCO;
   position?: GCP;
-  title?: string | string[];
+  title?: string | string[] | boolean | null;
   [key: string]: any;
 };
 
@@ -261,6 +261,10 @@ export const LegendCategory: GCC<LegendCategoryOptions> = (options) => {
 
     const finalLayout = inferComponentLayout(position, layout);
 
+    const { legendCategory: legendTheme = {} } = theme;
+    const titleText = titleContent(title);
+    const hasSpecifiedTitle = !Array.isArray(title) && title !== undefined;
+
     const legendStyle = {
       orientation: ['right', 'left', 'center'].includes(position)
         ? 'vertical'
@@ -270,11 +274,10 @@ export const LegendCategory: GCC<LegendCategoryOptions> = (options) => {
       layout: cols !== undefined ? 'grid' : 'flex',
       ...(cols !== undefined && { gridCol: cols }),
       ...(gridRow !== undefined && { gridRow }),
-      titleText: titleContent(title),
+      ...(hasSpecifiedTitle && { title: Boolean(titleText) }),
+      titleText,
       ...inferCategoryStyle(options, context),
     };
-
-    const { legendCategory: legendTheme = {} } = theme;
 
     // Filter out the data items with empty string IDs in the wordCloud's data before generating the legend.
     const categoryStyle = adaptor(

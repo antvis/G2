@@ -45,7 +45,10 @@ export function maybeAppend<T>(
   return select(parent).select(selector);
 }
 
-export function titleContent(field: string | string[]): string {
+export function titleContent(
+  field: string | string[] | boolean | null | undefined,
+): string {
+  if (typeof field === 'boolean') return '';
   return Array.isArray(field) ? field.join(', ') : `${field || ''}`;
 }
 

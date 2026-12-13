@@ -176,7 +176,8 @@ async function applyMarkTransform(
 }
 
 function fieldOf(encode: NormalizedEncodeSpec): string {
-  const { type, value } = encode;
+  const { type, value, field } = encode;
   if (type === 'field' && typeof value === 'string') return value;
+  if (typeof field === 'string') return field;
   return null;
 }

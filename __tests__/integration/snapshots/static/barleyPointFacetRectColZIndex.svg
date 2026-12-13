@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="800" color-interpolation-filters="sRGB" style="background: transparent;">
   <defs>
-    <clipPath id="b" transform="matrix(1 0 0 1 -16 -29.5)">
-      <use href="#a" transform="matrix(1 0 0 1 16 29.5)"/>
+    <clipPath id="b" transform="matrix(1 0 0 1 -16 -16)">
+      <use href="#a" transform="matrix(1 0 0 1 16 16)"/>
     </clipPath>
   </defs>
   <g>
@@ -14,14 +14,14 @@
           <path width="608" height="768" x="16" y="16" fill="rgba(0,0,0,0)" d="m16 16 608 0 0 768-608 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="656" x="146" y="78" fill="rgba(0,0,0,0)" d="m146 78 358 0 0 656-358 0z" class="area"/>
+          <path width="358" height="683" x="146" y="51" fill="rgba(0,0,0,0)" d="m146 51 358 0 0 683-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="656" x="146" y="78" fill="rgba(0,0,0,0)" d="m146 78 358 0 0 656-358 0z" class="area"/>
+          <path width="358" height="683" x="146" y="51" fill="rgba(0,0,0,0)" d="m146 51 358 0 0 683-358 0z" class="area"/>
         </g>
         <g fill="none" class="component">
           <g fill="none" transform="matrix(1 0 0 1 16 16)">
-            <g fill="none" class="legend-category" transform="matrix(1 0 0 1 0 13.5)">
+            <g fill="none" class="legend-category">
               <g fill="none" class="legend-title-group">
                 <g fill="none" class="legend-title"/>
               </g>
@@ -86,118 +86,118 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="504" x2="504" y1="734" y2="78" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="504" x2="504" y1="734" y2="51" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 128.034)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 103.0932)">
                   <g>
                     <line x1="0" x2="4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 239.2203)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 218.856)">
                   <g>
                     <line x1="0" x2="4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 350.4068)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 334.6187)">
                   <g>
                     <line x1="0" x2="4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 461.5932)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 450.3813)">
                   <g>
                     <line x1="0" x2="4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 572.7797)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 566.144)">
                   <g>
                     <line x1="0" x2="4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 683.9661)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 504 681.9068)">
                   <g>
                     <line x1="0" x2="4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 128.034)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 103.0932)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="left" visibility="visible">Waseca</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 239.2203)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 218.856)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="left" visibility="visible">Crookston</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 350.4068)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 334.6187)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="left" visibility="visible">Morris</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 461.5932)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 450.3813)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="left" visibility="visible">University Farm</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 572.7797)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 566.144)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="left" visibility="visible">Duluth</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 683.9661)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 512 681.9068)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="left" visibility="visible">Grand Rapids</text>
                   </g>
                 </g>
               </g>
             </g>
-            <g fill="none" class="axis-title-group g2-axis-title-group" transform="matrix(1 0 0 1 627.22 406)">
+            <g fill="none" class="axis-title-group g2-axis-title-group" transform="matrix(1 0 0 1 627.22 392.5)">
               <g transform="matrix(0 -1 1 0 -26.5 12)">
                 <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-title g2-axis-title" dominant-baseline="central" dx=".5" dy="11.5" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".9" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle">site</text>
               </g>
             </g>
           </g>
         </g>
-        <g transform="matrix(1 0 0 1 146 78)">
-          <path width="358" height="656" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 656-358 0z" class="plot"/>
+        <g transform="matrix(1 0 0 1 146 51)">
+          <path width="358" height="683" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 683-358 0z" class="plot"/>
           <g fill="none" class="main-layer">
             <g>
-              <path width="358" height="100.0678" x="0" y="333.5593" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 333.5593 358 0 0 100.0678-358 0z" class="element"/>
+              <path width="358" height="104.1864" x="0" y="347.2881" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 347.2881 358 0 0 104.1865-358 0z" class="element"/>
             </g>
             <g>
-              <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-width="0" d="m0 0 358 0 0 100.0678-358 0z" class="element"/>
+              <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-width="0" d="m0 0 358 0 0 104.1864-358 0z" class="element"/>
             </g>
             <g>
-              <path width="358" height="100.0678" x="0" y="222.3729" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 222.3729 358 0 0 100.0678-358 0z" class="element"/>
+              <path width="358" height="104.1864" x="0" y="231.5254" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 231.5254 358 0 0 104.1865-358 0z" class="element"/>
             </g>
             <g>
-              <path width="358" height="100.0678" x="0" y="111.1864" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 111.1864 358 0 0 100.0678-358 0z" class="element"/>
+              <path width="358" height="104.1864" x="0" y="115.7627" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 115.7627 358 0 0 104.1865-358 0z" class="element"/>
             </g>
             <g>
-              <path width="358" height="100.0678" x="0" y="555.9322" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 555.9322 358 0 0 100.0678-358 0z" class="element"/>
+              <path width="358" height="104.1864" x="0" y="578.8136" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 578.8136 358 0 0 104.1864-358 0z" class="element"/>
             </g>
             <g>
-              <path width="358" height="100.0678" x="0" y="444.7458" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 444.7458 358 0 0 100.0678-358 0z" class="element"/>
+              <path width="358" height="104.1864" x="0" y="463.0508" fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-width="0" d="m0 463.0508 358 0 0 104.1865-358 0z" class="element"/>
             </g>
           </g>
           <g fill="none" class="label-layer"/>
         </g>
       </g>
-      <g fill="none" class="view" transform="matrix(1 0 0 1 146 411.5593)">
+      <g fill="none" class="view" transform="matrix(1 0 0 1 146 398.2881)">
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g fill="none" class="component">
           <g fill="none" class="axis">
@@ -205,19 +205,19 @@
               <g fill="none" class="axis-grid g2-axis-grid">
                 <g fill="none" class="grid-line-group">
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                 </g>
                 <g fill="none" class="grid-region-group"/>
@@ -226,7 +226,7 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="358" y1="100.0678" y2="100.0678" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="358" y1="104.1864" y2="104.1864" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group"/>
@@ -241,108 +241,108 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="0" y1="100.0678" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="0" y1="104.1864" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.0034)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.2093)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.0102)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.628)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 25.017)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 26.0466)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 35.0237)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 36.4653)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 45.0305)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 46.8839)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 55.0373)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 57.3025)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 65.044)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 67.7212)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 75.0508)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 78.1398)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 85.0576)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 88.5585)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 95.0644)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 98.9771)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.0034)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.2093)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Trebi</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.0102)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.628)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Wisconsin No. 38</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 25.017)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 26.0466)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 457</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 35.0237)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 36.4653)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Glabron</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 45.0305)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 46.8839)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Peatland</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 55.0373)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 57.3025)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Velvet</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 65.044)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 67.7212)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 475</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 75.0508)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 78.1398)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Manchuria</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 85.0576)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 88.5585)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 462</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 95.0644)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 98.9771)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Svansota</text>
                   </g>
@@ -353,89 +353,89 @@
           </g>
         </g>
         <g>
-          <path width="358" height="100.0678" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="plot"/>
+          <path width="358" height="104.1864" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="plot"/>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 35.024 358 0" class="element"/>
+              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 36.465 358 0" class="element"/>
             </g>
           </g>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M84.6402 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M84.6402 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M196.6894 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M196.6894 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M141.3622 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M141.3622 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M174.605 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M174.605 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M151.3583 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M151.3583 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M198.0843 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M198.0843 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M151.5908 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M151.5908 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M124.8571 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M124.8571 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M68.3675 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M68.3675 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M170.4207 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M170.4207 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M83.9428 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M83.9428 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M152.9856 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M152.9856 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M87.6623 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M87.6623 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M83.2454 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M83.2454 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M99.0532 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M99.0532 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M80.6883 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M80.6883 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M74.6441 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M74.6441 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M92.0792 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M92.0792 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M105.5623 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M105.5623 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M161.3545 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M161.3545 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
           </g>
           <g fill="none" class="label-layer"/>
         </g>
       </g>
-      <g fill="none" class="view" transform="matrix(1 0 0 1 146 78)">
+      <g fill="none" class="view" transform="matrix(1 0 0 1 146 51)">
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g fill="none" class="component">
           <g fill="none" class="axis">
@@ -443,19 +443,19 @@
               <g fill="none" class="axis-grid g2-axis-grid">
                 <g fill="none" class="grid-line-group">
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                 </g>
                 <g fill="none" class="grid-region-group"/>
@@ -464,7 +464,7 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="358" y1="100.0678" y2="100.0678" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="358" y1="104.1864" y2="104.1864" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group"/>
@@ -479,115 +479,115 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="0" y1="100.0678" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="0" y1="104.1864" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.0034)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.2093)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.0102)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.628)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 25.017)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 26.0466)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 35.0237)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 36.4653)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 45.0305)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 46.8839)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 55.0373)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 57.3025)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 65.044)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 67.7212)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 75.0508)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 78.1398)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 85.0576)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 88.5585)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 95.0644)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 98.9771)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.0034)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.2093)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Trebi</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.0102)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.628)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Wisconsin No. 38</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 25.017)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 26.0466)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 457</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 35.0237)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 36.4653)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Glabron</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 45.0305)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 46.8839)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Peatland</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 55.0373)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 57.3025)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Velvet</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 65.044)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 67.7212)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 475</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 75.0508)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 78.1398)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Manchuria</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 85.0576)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 88.5585)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 462</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 95.0644)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 98.9771)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Svansota</text>
                   </g>
                 </g>
               </g>
             </g>
-            <g fill="none" class="axis-title-group g2-axis-title-group" transform="matrix(1 0 0 1 -133.26 50.0339)">
+            <g fill="none" class="axis-title-group g2-axis-title-group" transform="matrix(1 0 0 1 -133.26 52.0932)">
               <g transform="matrix(0 -1 1 0 -7.5 .5)">
                 <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-title g2-axis-title" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".9" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle">variety</text>
               </g>
@@ -595,89 +595,89 @@
           </g>
         </g>
         <g>
-          <path width="358" height="100.0678" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="plot"/>
+          <path width="358" height="104.1864" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="plot"/>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 35.024 358 0" class="element"/>
+              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 36.465 358 0" class="element"/>
             </g>
           </g>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M237.1388 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M237.1388 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M281.3076 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M281.3076 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M226.4453 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M226.4453 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M246.67 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M246.67 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M341.5164 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M341.5164 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M301.5323 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M301.5323 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M355 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M355 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M235.0466 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M235.0466 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M222.4934 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M222.4934 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M306.414 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M306.414 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M129.739 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M129.739 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M159.4947 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M159.4947 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M164.8415 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M164.8415 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M157.17 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M157.17 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M239.6957 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M239.6957 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M190.6453 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M190.6453 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M208.0804 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M208.0804 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M147.6389 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M147.6389 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M184.1363 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M184.1363 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M301.9972 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M301.9972 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
           </g>
           <g fill="none" class="label-layer"/>
         </g>
       </g>
-      <g fill="none" class="view" transform="matrix(1 0 0 1 146 300.3729)">
+      <g fill="none" class="view" transform="matrix(1 0 0 1 146 282.5254)">
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g fill="none" class="component">
           <g fill="none" class="axis">
@@ -685,19 +685,19 @@
               <g fill="none" class="axis-grid g2-axis-grid">
                 <g fill="none" class="grid-line-group">
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                 </g>
                 <g fill="none" class="grid-region-group"/>
@@ -706,7 +706,7 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="358" y1="100.0678" y2="100.0678" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="358" y1="104.1864" y2="104.1864" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group"/>
@@ -721,108 +721,108 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="0" y1="100.0678" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="0" y1="104.1864" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.0034)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.2093)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.0102)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.628)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 25.017)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 26.0466)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 35.0237)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 36.4653)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 45.0305)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 46.8839)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 55.0373)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 57.3025)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 65.044)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 67.7212)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 75.0508)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 78.1398)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 85.0576)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 88.5585)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 95.0644)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 98.9771)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.0034)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.2093)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Trebi</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.0102)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.628)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Wisconsin No. 38</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 25.017)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 26.0466)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 457</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 35.0237)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 36.4653)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Glabron</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 45.0305)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 46.8839)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Peatland</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 55.0373)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 57.3025)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Velvet</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 65.044)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 67.7212)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 475</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 75.0508)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 78.1398)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Manchuria</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 85.0576)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 88.5585)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 462</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 95.0644)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 98.9771)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Svansota</text>
                   </g>
@@ -833,89 +833,89 @@
           </g>
         </g>
         <g>
-          <path width="358" height="100.0678" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="plot"/>
+          <path width="358" height="104.1864" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="plot"/>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 35.024 358 0" class="element"/>
+              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 36.465 358 0" class="element"/>
             </g>
           </g>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M87.6623 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M87.6623 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M96.961 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M96.961 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M76.039 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M76.039 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M78.596 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M78.596 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M201.5713 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M201.5713 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M96.496 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M96.496 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M108.1194 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M108.1194 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M104.6324 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M104.6324 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M53.9545 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M53.9545 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M101.8428 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M101.8428 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M136.0155 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M136.0155 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M141.3622 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M141.3622 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M140.6648 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M140.6648 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M167.1661 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M167.1661 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M221.5635 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M221.5635 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M199.944 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M199.944 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M224.1206 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M224.1206 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M197.6194 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M197.6194 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M204.8258 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M204.8258 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M225.283 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M225.283 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
           </g>
           <g fill="none" class="label-layer"/>
         </g>
       </g>
-      <g fill="none" class="view" transform="matrix(1 0 0 1 146 189.1864)">
+      <g fill="none" class="view" transform="matrix(1 0 0 1 146 166.7627)">
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g fill="none" class="component">
           <g fill="none" class="axis">
@@ -923,19 +923,19 @@
               <g fill="none" class="axis-grid g2-axis-grid">
                 <g fill="none" class="grid-line-group">
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                 </g>
                 <g fill="none" class="grid-region-group"/>
@@ -944,7 +944,7 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="358" y1="100.0678" y2="100.0678" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="358" y1="104.1864" y2="104.1864" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group"/>
@@ -959,108 +959,108 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="0" y1="100.0678" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="0" y1="104.1864" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.0034)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.2093)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.0102)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.628)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 25.017)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 26.0466)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 35.0237)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 36.4653)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 45.0305)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 46.8839)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 55.0373)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 57.3025)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 65.044)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 67.7212)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 75.0508)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 78.1398)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 85.0576)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 88.5585)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 95.0644)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 98.9771)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.0034)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.2093)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Trebi</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.0102)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.628)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Wisconsin No. 38</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 25.017)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 26.0466)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 457</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 35.0237)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 36.4653)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Glabron</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 45.0305)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 46.8839)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Peatland</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 55.0373)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 57.3025)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Velvet</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 65.044)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 67.7212)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 475</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 75.0508)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 78.1398)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Manchuria</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 85.0576)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 88.5585)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 462</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 95.0644)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 98.9771)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Svansota</text>
                   </g>
@@ -1071,89 +1071,89 @@
           </g>
         </g>
         <g>
-          <path width="358" height="100.0678" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="plot"/>
+          <path width="358" height="104.1864" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="plot"/>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 35.024 358 0" class="element"/>
+              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 36.465 358 0" class="element"/>
             </g>
           </g>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M174.8375 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M174.8375 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M162.2843 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M162.2843 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M178.557 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M178.557 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M184.6012 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M184.6012 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M223.6557 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M223.6557 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M214.822 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M214.822 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M235.0466 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M235.0466 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M186.461 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M186.461 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M203.896 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M203.896 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M244.1129 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M244.1129 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M126.2519 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M126.2519 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M78.8286 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M78.8286 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M40.239 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M40.239 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M119.9752 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M119.9752 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M188.0882 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M188.0882 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M135.783 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M135.783 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M109.2817 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M109.2817 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M72.3194 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M72.3194 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M120.4402 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M120.4402 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M146.709 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M146.709 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
           </g>
           <g fill="none" class="label-layer"/>
         </g>
       </g>
-      <g fill="none" class="view" transform="matrix(1 0 0 1 146 633.9322)">
+      <g fill="none" class="view" transform="matrix(1 0 0 1 146 629.8135)">
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g fill="none" class="component">
           <g fill="none" class="axis">
@@ -1161,19 +1161,19 @@
               <g fill="none" class="axis-grid g2-axis-grid">
                 <g fill="none" class="grid-line-group">
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                 </g>
                 <g fill="none" class="grid-region-group"/>
@@ -1182,65 +1182,65 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="358" y1="100.0678" y2="100.0678" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="358" y1="104.1864" y2="104.1864" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 38.822 100.0678)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 38.822 104.1864)">
                   <g>
                     <line x1="0" x2="0" y1="0" y2="4" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 108.5623 100.0678)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 108.5623 104.1864)">
                   <g>
                     <line x1="0" x2="0" y1="0" y2="4" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 178.3025 100.0678)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 178.3025 104.1864)">
                   <g>
                     <line x1="0" x2="0" y1="0" y2="4" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 248.0427 100.0678)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 248.0427 104.1864)">
                   <g>
                     <line x1="0" x2="0" y1="0" y2="4" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 317.7829 100.0678)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 317.7829 104.1864)">
                   <g>
                     <line x1="0" x2="0" y1="0" y2="4" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 38.822 108.0678)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 38.822 112.1864)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="11.5" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle" visibility="visible">20</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 108.5623 108.0678)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 108.5623 112.1864)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="11.5" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle" visibility="visible">30</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 178.3025 108.0678)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 178.3025 112.1864)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="11.5" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle" visibility="visible">40</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 248.0427 108.0678)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 248.0427 112.1864)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="11.5" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle" visibility="visible">50</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 317.7829 108.0678)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 317.7829 112.1864)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="11.5" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle" visibility="visible">60</text>
                   </g>
                 </g>
               </g>
             </g>
-            <g fill="none" class="axis-title-group g2-axis-title-group" transform="matrix(1 0 0 1 179 154.5678)">
+            <g fill="none" class="axis-title-group g2-axis-title-group" transform="matrix(1 0 0 1 179 158.6864)">
               <g transform="matrix(1 0 0 1 0 8)">
                 <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-title g2-axis-title" dominant-baseline="central" dx=".5" dy="-11.5" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".9" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="middle">yield</text>
               </g>
@@ -1253,108 +1253,108 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="0" y1="100.0678" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="0" y1="104.1864" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.0034)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.2093)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.0102)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.628)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 25.017)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 26.0466)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 35.0237)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 36.4653)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 45.0305)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 46.8839)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 55.0373)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 57.3025)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 65.044)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 67.7212)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 75.0508)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 78.1398)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 85.0576)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 88.5585)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 95.0644)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 98.9771)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.0034)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.2093)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Trebi</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.0102)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.628)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Wisconsin No. 38</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 25.017)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 26.0466)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 457</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 35.0237)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 36.4653)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Glabron</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 45.0305)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 46.8839)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Peatland</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 55.0373)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 57.3025)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Velvet</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 65.044)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 67.7212)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 475</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 75.0508)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 78.1398)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Manchuria</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 85.0576)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 88.5585)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 462</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 95.0644)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 98.9771)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Svansota</text>
                   </g>
@@ -1365,89 +1365,89 @@
           </g>
         </g>
         <g>
-          <path width="358" height="100.0678" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="plot"/>
+          <path width="358" height="104.1864" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="plot"/>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 35.024 358 0" class="element"/>
+              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 36.465 358 0" class="element"/>
             </g>
           </g>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M126.2519 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M126.2519 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M99.5181 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M99.5181 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M103.2376 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M103.2376 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M56.9766 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M56.9766 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M103.935 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M103.935 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M120.6727 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M120.6727 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M70.2273 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M70.2273 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M138.3402 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M138.3402 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M33.7299 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M33.7299 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M136.713 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M136.713 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M50.7 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M50.7 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M-3 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M-3 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M12.3428 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M12.3428 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M121.1376 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M121.1376 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M40.239 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M40.239 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M32.1026 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M32.1026 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M35.1247 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M35.1247 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M83.013 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M83.013 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M2.5792 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M2.5792 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M40.4714 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M40.4714 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
           </g>
           <g fill="none" class="label-layer"/>
         </g>
       </g>
-      <g fill="none" class="view" transform="matrix(1 0 0 1 146 522.7458)">
+      <g fill="none" class="view" transform="matrix(1 0 0 1 146 514.0508)">
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" stroke="rgba(0,0,0,1)" stroke-width="1" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g>
-          <path width="358" height="100.0678" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="area"/>
+          <path width="358" height="104.1864" x="0" y="0" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="area"/>
         </g>
         <g fill="none" class="component">
           <g fill="none" class="axis">
@@ -1455,19 +1455,19 @@
               <g fill="none" class="axis-grid g2-axis-grid">
                 <g fill="none" class="grid-line-group">
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m38.822 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m108.5623 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m178.3025 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m248.0427 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                   <g>
-                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 100.0678 0-100.0678" class="grid-line"/>
+                    <path fill="none" stroke="rgba(29,33,41,1)" stroke-dasharray="3,4" stroke-opacity=".1" stroke-width=".5" d="m317.783 104.1864 0-104.1864" class="grid-line"/>
                   </g>
                 </g>
                 <g fill="none" class="grid-region-group"/>
@@ -1476,7 +1476,7 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="358" y1="100.0678" y2="100.0678" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="358" y1="104.1864" y2="104.1864" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group"/>
@@ -1491,108 +1491,108 @@
             <g fill="none" class="axis-main-group g2-axis-main-group">
               <g fill="none" class="axis-line-group g2-axis-line-group">
                 <g>
-                  <line x1="0" x2="0" y1="100.0678" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
+                  <line x1="0" x2="0" y1="104.1864" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-opacity=".45" stroke-width=".5" class="axis-line g2-axis-line" opacity="0"/>
                 </g>
               </g>
               <g fill="none" class="axis-tick-group g2-axis-tick-group">
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.0034)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 5.2093)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.0102)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 15.628)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 25.017)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 26.0466)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 35.0237)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 36.4653)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 45.0305)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 46.8839)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 55.0373)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 57.3025)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 65.044)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 67.7212)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 75.0508)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 78.1398)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 85.0576)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 88.5585)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
-                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 95.0644)">
+                <g fill="none" class="axis-tick g2-axis-tick" transform="matrix(1 0 0 1 0 98.9771)">
                   <g>
                     <line x1="0" x2="-4" y1="0" y2="0" fill="none" stroke="rgba(29,33,41,1)" stroke-width="1" class="axis-tick-item g2-axis-tick-item" opacity=".45"/>
                   </g>
                 </g>
               </g>
               <g fill="none" class="axis-label-group g2-axis-label-group">
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.0034)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 5.2093)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Trebi</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.0102)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 15.628)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Wisconsin No. 38</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 25.017)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 26.0466)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 457</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 35.0237)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 36.4653)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Glabron</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 45.0305)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 46.8839)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Peatland</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 55.0373)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 57.3025)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Velvet</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 65.044)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 67.7212)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 475</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 75.0508)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 78.1398)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Manchuria</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 85.0576)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 88.5585)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">No. 462</text>
                   </g>
                 </g>
-                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 95.0644)">
+                <g fill="none" class="axis-label g2-axis-label" transform="matrix(1 0 0 1 -8 98.9771)">
                   <g>
                     <text fill="rgba(29,33,41,1)" stroke-width="1" class="axis-label-item g2-axis-label-item" dominant-baseline="central" dx=".5" dy="0" font-family="sans-serif" font-size="12" font-style="normal" font-variant="normal" font-weight="normal" opacity=".45" paint-order="stroke" style="transform:translate(0px, 0px);" text-anchor="end">Svansota</text>
                   </g>
@@ -1603,72 +1603,72 @@
           </g>
         </g>
         <g>
-          <path width="358" height="100.0678" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 100.0678-358 0z" class="plot"/>
+          <path width="358" height="104.1864" fill="rgba(0,0,0,0)" d="m0 0 358 0 0 104.1864-358 0z" class="plot"/>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 35.024 358 0" class="element"/>
+              <path fill="none" stroke="rgba(128,128,128,1)" stroke-width="2" d="m0 36.465 358 0" class="element"/>
             </g>
           </g>
           <g fill="none" class="main-layer">
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M98.3558 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M98.3558 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M103.2376 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M103.2376 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M75.574 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M75.574 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M79.7584 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M79.7584 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M132.9934 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M132.9934 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M130.6688 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M130.6688 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M92.3116 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M92.3116 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M119.5103 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M119.5103 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M126.9492 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M126.9492 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M116.7207 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(23,131,255,1)" stroke-opacity=".95" stroke-width="1" d="M116.7207 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M53.722 75.0508a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M53.722 78.1398a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M76.7364 35.0237a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M76.7364 36.4653a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M51.3974 95.0644a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M51.3974 98.9771a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M53.0247 55.0373a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M53.0247 57.3025a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M109.7467 5.0034a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M109.7467 5.2093a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M54.652 25.017a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M54.652 26.0466a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M53.2571 85.0576a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M53.2571 88.5585a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M115.0935 45.0305a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M115.0935 46.8839a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M87.1974 65.044a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M87.1974 67.7212a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
             <g>
-              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M100.913 15.0102a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
+              <path fill="rgba(0,0,0,0)" stroke="rgba(0,201,201,1)" stroke-opacity=".95" stroke-width="1" d="M100.913 15.628a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" class="element"/>
             </g>
           </g>
           <g fill="none" class="label-layer"/>

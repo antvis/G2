@@ -846,10 +846,17 @@ function computeCategoryLegendSize(
     const [defaultTitle, specifiedTitle] = Array.isArray(title)
       ? [title, undefined]
       : [undefined, title];
-    return deepMix({ title: defaultTitle }, legendCategory, {
+    const merged = deepMix({ title: defaultTitle }, legendCategory, {
       ...component,
       title: specifiedTitle,
     });
+    if (merged.showTitle === false) merged.title = false;
+    else if (merged.showTitle === true && merged.title === false) {
+      merged.title = defaultTitle;
+    }
+    if (merged.title === true) merged.title = defaultTitle;
+    if (merged.title === '') merged.title = false;
+    return merged;
   };
 
   const {

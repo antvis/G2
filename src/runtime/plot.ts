@@ -664,12 +664,37 @@ async function initializeMarks(
     // Use the fields of the first channel as the title.
     const { values: FV } = channels[0];
     const fields = Array.from(new Set(FV.map((d) => d.field).filter(defined)));
+    const normalizeGuide = (guide: any) => {
+      if (!guide || typeof guide !== 'object') return guide;
+      if (Array.isArray(guide)) return guide.map(normalizeGuide);
+      const { title, style } = guide;
+      const normalizedStyle =
+        style && typeof style === 'object' && 'title' in style
+          ? normalizeGuide(style)
+          : style;
+      let normalizedTitle = title;
+      if (Array.isArray(title)) {
+        normalizedTitle = title.join(', ');
+      } else if (title === true) {
+        normalizedTitle = fields.length === 0 ? undefined : fields.join(', ');
+      }
+      if (normalizedTitle === title && normalizedStyle === style) return guide;
+      return {
+        ...guide,
+        ...('title' in guide && { title: normalizedTitle }),
+        ...(normalizedStyle !== style && { style: normalizedStyle }),
+      };
+    };
+    const normalizedScaleOptions =
+      'guide' in scaleOptions
+        ? { ...scaleOptions, guide: normalizeGuide(scaleOptions.guide) }
+        : scaleOptions;
     const options = deepMix(
       {
         guide: { title: fields.length === 0 ? undefined : fields },
         field: fields[0],
       },
-      scaleOptions,
+      normalizedScaleOptions,
     );
 
     // Use the name of the first channel as the scale name.

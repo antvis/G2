@@ -88,15 +88,21 @@ export const inferColor = useOverrideAdaptor<G2ViewTree>(
       return [Array.from(new Set(values)), 'ordinal'];
     };
 
-    const title = typeof encodeColor === 'string' ? encodeColor : '';
+    const field = typeof encodeColor === 'string' ? encodeColor : undefined;
     const [domain, type] = domainColor();
 
     return {
-      encode: { color: { type: 'column', value: domain ?? [] } },
+      encode: { color: { type: 'column', value: domain ?? [], field } },
       scale: { color: deepMix({}, scaleColor, { domain, type }) },
-      ...(legend === undefined && {
-        legend: { color: deepMix({ title }, legendColor) },
-      }),
+      ...(legend === undefined &&
+        legendColor !== undefined && {
+          legend: {
+            color:
+              typeof legendColor === 'object' && legendColor !== null
+                ? { ...legendColor }
+                : legendColor,
+          },
+        }),
     };
   },
 );
