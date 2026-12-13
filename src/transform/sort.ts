@@ -71,7 +71,7 @@ export const Sort: TC<SortOptions> = (options = {}) => {
       sortedDomain.reverse();
     }
     const s = typeof slice === 'number' ? [0, slice] : slice;
-    const slicedDomain = slice ? sortedDomain.slice(...s) : sortedDomain;
+    const slicedDomain = s ? sortedDomain.slice(...s) : sortedDomain;
     return [
       sortedI,
       deepMix(mark, { scale: { [channel]: { domain: slicedDomain } } }),
