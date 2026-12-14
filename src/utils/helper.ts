@@ -52,13 +52,13 @@ export function dataOf(element: G2Element, viewData?: any) {
 
 /**
  * @description Get element's series name.
- * @param elemenet G2 element.
+ * @param element G2 element.
  * @returns The series name of the element.
  */
-export function seriesOf(elemenet: G2Element): string {
-  const viewData = getViewFromElement(elemenet).__data__;
+export function seriesOf(element: G2Element): string {
+  const viewData = getViewFromElement(element).__data__;
   const { scale } = viewData;
-  return groupNameOf(scale, elemenet.__data__);
+  return groupNameOf(scale, element.__data__, element);
 }
 
 /**
@@ -80,7 +80,11 @@ function getSeriesByMarkKey(scale: Record<string, Base<any>>, datum) {
 /**
  * Get group name with view's scale and element's datum.
  */
-export function groupNameOf(scale: Record<string, Base<any>>, datum) {
+export function groupNameOf(
+  scale: Record<string, Base<any>>,
+  datum,
+  element?: G2Element,
+) {
   const { color: scaleColor, facet = false } = scale;
   const { color, series } = datum;
   const scaleSeries = getSeriesByMarkKey(scale, datum);
@@ -105,6 +109,18 @@ export function groupNameOf(scale: Record<string, Base<any>>, datum) {
     !facet
   ) {
     return scaleSeries.invert(series);
+  }
+  // A palette can repeat. Read the unscaled category from the current mark.
+  const layer = element?.parentNode as G2Element;
+  const mark = layer?.__data__;
+  if (mark?.encode?.color) {
+    const view = getViewFromElement(layer)?.__data__;
+    const channels = view?.markState?.get(mark)?.channels;
+    const channel = channels?.find((d) => d.name === 'color');
+    if (channel?.scale?.type === 'ordinal') {
+      const category = mark.encode.color.value?.[datum.index];
+      if (defined(category)) return category;
+    }
   }
   if (invertAble(scaleColor)) {
     const name = scaleColor.invert(color);
