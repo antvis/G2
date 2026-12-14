@@ -307,7 +307,7 @@ function groupItems(
 
       return definedItems.map(
         ({ color = itemColorOf(element) || theme.color, name, ...item }) => {
-          const groupName = groupNameOf(scale, datum);
+          const groupName = groupNameOf(scale, datum, element);
           // callback's priority is higher than groupName.
           const name1 =
             useGroupName && !(CALLBACK_ITEM_SYMBOL in item)
