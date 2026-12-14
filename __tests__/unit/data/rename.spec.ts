@@ -24,4 +24,11 @@ describe('rename', () => {
     const p3 = Rename({});
     expect(p3(data)).toEqual(data);
   });
+
+  it('preserves unmapped fields that share names with Object properties', () => {
+    const data = [{ constructor: 'Ferrari', points: 25 }];
+    const rename = Rename({ points: 'score' });
+
+    expect(rename(data)).toEqual([{ constructor: 'Ferrari', score: 25 }]);
+  });
 });
