@@ -62,7 +62,7 @@ export const StackY: TC<StackYOptions> = (options = {}) => {
       // Store the first and last layer.
       const FG = PG.length > 0 ? PG : NG;
       const LG = NG.length > 0 ? NG : PG;
-      let i = PG.length - 1;
+      let i = FG.length - 1;
       let j = 0;
       // Find the last non-zero index.
       while (i > 0 && Y[FG[i]] === 0) i--;
