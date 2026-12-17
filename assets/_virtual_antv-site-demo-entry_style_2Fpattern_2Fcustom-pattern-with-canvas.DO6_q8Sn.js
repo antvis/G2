@@ -1,0 +1,7 @@
+import{t as e}from"./src.i4GUz6rN.js";var t=new e({container:`container`,width:550,height:500,paddingBottom:80});function n(e,t){return Object.entries(t).forEach(([t,n])=>e[t]=n)}function r(e,t,r,i,a=!1){n(e,{globalAlpha:1,strokeStyle:t,strokeOpacity:.9}),n(e,{lineWidth:.5,lineCap:`square`});let o=`
+       M 0 ${-i} L ${r*2} ${i}
+       M ${-r} ${-i} L ${r} ${i}
+       M ${-r} 0 L ${r} ${i*2}`;if(e.stroke(new Path2D(o)),a){let t=`
+         M ${-r} ${i} L ${r} ${-i}
+         M ${-r} ${i*2} L ${r*2} ${-i}
+         M 0 ${i*2} L ${r*2} 0`;e.stroke(new Path2D(t))}}var i=(e,t,i=!1,a=!1)=>{let o=a?3:5,s=Math.abs(o/Math.sin(Math.PI/4)),c=o/Math.sin(Math.PI/4),l=function(e,t){let n=document.createElement(`canvas`),r=window.devicePixelRatio;return n.width=e*r,n.height=t*r,n.style.width=`${e}px`,n.style.height=`${t}px`,n.getContext(`2d`).scale(r,r),n}(s,c),u=l.getContext(`2d`);return function(e,t,r,i){n(e,{fillStyle:i}),e.fillRect(0,0,t,r)}(u,s,c,e),r(u,t,s,c,i),l},a=i(`#edaa53`,`#44120c`,!0,!0),o=i(`#edaa53`,`#44120c`,!0),s=i(`#edaa53`,`#fff`);t.options({type:`cell`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/bmw-prod/68d3f380-089e-4683-ab9e-4493200198f9.json`},encode:{x:`name`,y:`country`,color:`#edaa53`},style:{radius:1/0,inset:1,shadowBlur:10,shadowColor:`rgba(0,0,0,0.3)`,fill:({value:e})=>({image:60<=e&&e<90?a:e>=50?o:s,repetition:`repeat`})},animate:{enter:{type:`fadeIn`}}}),t.render();

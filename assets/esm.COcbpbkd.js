@@ -1,0 +1,1 @@
+export{t as threedlib}from"./esm.Dmy6dhsp.js";
