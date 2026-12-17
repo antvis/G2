@@ -45,8 +45,8 @@ function upper(I: number[], V: number[]): number {
  * Group marks by x and reserve outlier indexes.
  */
 function OutlierY() {
-  return (I: number[], mark) => {
-    const { encode } = mark;
+  return (I: number[], mark, { library }) => {
+    const { shape, ...encode } = mark.encode;
     const { y, x } = encode;
     const { value: V } = y;
     const { value: X } = x;
@@ -56,6 +56,15 @@ function OutlierY() {
       const hi = upper(I, V);
       return I.filter((i) => V[i] < lo || V[i] > hi);
     });
+    // Let outliers use their own style or default for box-only shapes.
+    const shapeName = shape?.constant ? shape.value[0] : undefined;
+    if (
+      typeof shapeName === 'string' &&
+      !library['mark.point']?.props?.shape?.[shapeName] &&
+      !library[`shape.point.${shapeName}`]
+    ) {
+      return [FI, { ...mark, encode }];
+    }
     return [FI, mark];
   };
 }
