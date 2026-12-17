@@ -1,0 +1,23 @@
+__tests__/unit/api/boxplot.spec.ts
+  s_347cfb39de634e::t_a2eb97be0c0ce2 30-33,37,47,50-51,57,63,68-70
+  s_347cfb39de634e::t_a05681a6bb8f8d 15-18,27-29,34-36,42-46
+  s_347cfb39de634e::t_4be5fdeae31da2 1-14,19-26,38-41,48-49,52-56,58-62,64-67,71-72
+src/mark/boxplot.ts
+  s_347cfb39de634e::t_60d6fd263cc8e7 48-49,59-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f8566e90dd975c8060cc6b65b9c6dbc5602be3c6",
+  "prompts": {},
+  "sessions": {
+    "s_347cfb39de634e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a282fa-8e83-7560-837e-8804d6f180ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "interstellarmt <787982239@qq.com>"
+    }
+  }
+}
