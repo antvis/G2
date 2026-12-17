@@ -56,12 +56,12 @@ function OutlierY() {
       const hi = upper(I, V);
       return I.filter((i) => V[i] < lo || V[i] > hi);
     });
-    // Only inherit the box's violin shape if the point mark supports it.
+    // Let outliers use their own style or default for box-only shapes.
+    const shapeName = shape?.constant ? shape.value[0] : undefined;
     if (
-      shape?.constant &&
-      shape.value[0] === 'violin' &&
-      !library['mark.point']?.props?.shape?.violin &&
-      !library['shape.point.violin']
+      typeof shapeName === 'string' &&
+      !library['mark.point']?.props?.shape?.[shapeName] &&
+      !library[`shape.point.${shapeName}`]
     ) {
       return [FI, { ...mark, encode }];
     }

@@ -1,8 +1,9 @@
 import { Chart } from '../../../src';
+import { Box } from '../../../src/shape/box/box';
 import { Diamond } from '../../../src/shape/point/diamond';
 import { createNodeGCanvas } from '../../integration/utils/createNodeGCanvas';
 
-describe('boxplot violin outliers', () => {
+describe('boxplot outliers', () => {
   let chart: Chart;
 
   beforeEach(() => {
@@ -38,19 +39,19 @@ describe('boxplot violin outliers', () => {
   }
 
   it.each([
-    ['literal', 'violin', {}],
-    [
-      'explicit constant',
-      { type: 'constant', value: 'violin' },
-      { point: true },
-    ],
-  ])('renders a single outlier with %s encoding', async (_, shape, style) => {
-    const elements = await render(shape, style);
-    expect(elements).toMatchObject([
-      { type: 'box', shape: 'violin', items: { max: 255 } },
-      { type: 'point', items: { outlier: 1000 } },
-    ]);
-  });
+    ['box', 'box', {}],
+    ['violin', 'violin', {}],
+    ['violin', { type: 'constant', value: 'violin' }, { point: true }],
+  ])(
+    'renders a hollow outlier for %s with shape %j',
+    async (boxShape, shape, style) => {
+      const elements = await render(shape, style);
+      expect(elements).toMatchObject([
+        { type: 'box', shape: boxShape, items: { max: 255 } },
+        { type: 'point', fill: 'transparent', items: { outlier: 1000 } },
+      ]);
+    },
+  );
 
   it('preserves point styles', async () => {
     const [, point] = await render('violin', { pointFill: 'red' });
@@ -61,6 +62,12 @@ describe('boxplot violin outliers', () => {
     chart.getContext().library['shape.point.violin'] = Diamond;
     const [, point] = await render('violin');
     expect(point).toMatchObject({ type: 'point', shape: 'violin' });
+  });
+
+  it('keeps a built-in point shape shared with the box', async () => {
+    chart.getContext().library['shape.box.diamond'] = Box;
+    const [, point] = await render('diamond');
+    expect(point).toMatchObject({ type: 'point', shape: 'diamond' });
   });
 
   it('includes the maximum in the box when points are disabled', async () => {
