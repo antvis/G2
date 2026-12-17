@@ -1,0 +1,19 @@
+.github/workflows/publish.yml
+  s_bc8659500df78c::t_37ea03312749a9 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee22b5014bfb89b3eee2e0f2b4821d630599e537",
+  "prompts": {},
+  "sessions": {
+    "s_bc8659500df78c": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "2ebb0d2f-65c0-4c2d-93c0-713e92f281cd",
+        "model": "codefuse_official_channel/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}

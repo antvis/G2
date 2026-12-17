@@ -1,0 +1,37 @@
+site/docs/manual/core/mark/interval.en.mdx
+  s_d26ff9e5746dd0::t_fae377a4382df9 426
+  s_d26ff9e5746dd0::t_9528bf93e961a3 455-456
+  s_d26ff9e5746dd0::t_645a2974b87702 431
+site/docs/manual/core/mark/cell.en.mdx
+  s_d26ff9e5746dd0::t_3e2cac88fe05c4 151
+  s_d26ff9e5746dd0::t_da06d807b4e692 174-175
+site/docs/manual/core/mark/rect.en.mdx
+  s_d26ff9e5746dd0::t_16052eaaf97b34 176
+  s_d26ff9e5746dd0::t_73f8745a558f34 199-200
+site/docs/manual/core/mark/rect.zh.mdx
+  s_d26ff9e5746dd0::t_21647246e22f9c 200-201
+  s_d26ff9e5746dd0::t_082130edbf999d 177
+site/docs/manual/core/mark/cell.zh.mdx
+  s_d26ff9e5746dd0::t_809fac84430589 175-176
+  s_d26ff9e5746dd0::t_36d744790642fa 152
+site/docs/manual/core/mark/interval.zh.mdx
+  s_d26ff9e5746dd0::t_6fe827494220e0 428
+  s_d26ff9e5746dd0::t_0a12c010e28764 433
+  s_d26ff9e5746dd0::t_e9fb20a6c2750d 457-458
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1877d3ddea3241c38bcbc666a12fefc084f13439",
+  "prompts": {},
+  "sessions": {
+    "s_d26ff9e5746dd0": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "98d72aa9-823c-4422-b7c8-0c83c976520b",
+        "model": "codefuse_official_channel/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}

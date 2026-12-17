@@ -1,0 +1,14 @@
+package.json
+  h_15c7359be8727b 72,76-80,87-93,110,114,117,124,128,130-131,133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "da302570d5aaf128a41a5aaa8a912e9081fcba37",
+  "prompts": {},
+  "humans": {
+    "h_15c7359be8727b": {
+      "author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}

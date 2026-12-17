@@ -1,0 +1,21 @@
+CHANGELOG.md
+  s_8fcfd9fabe9349::t_f2c23e947f857d 1-28
+package.json
+  s_8fcfd9fabe9349::t_b0443557512ce3 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9521c7095d6805ff5c8d7b5316726dc553ac23a8",
+  "prompts": {},
+  "sessions": {
+    "s_8fcfd9fabe9349": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "082873be-d20d-4a03-902f-39a40c8b699c",
+        "model": "codefuse_official_channel/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "逍为 <xiaowei.wzw@antgroup.com>"
+    }
+  }
+}
