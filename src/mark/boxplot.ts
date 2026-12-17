@@ -45,8 +45,8 @@ function upper(I: number[], V: number[]): number {
  * Group marks by x and reserve outlier indexes.
  */
 function OutlierY() {
-  return (I: number[], mark) => {
-    const { encode } = mark;
+  return (I: number[], mark, { library }) => {
+    const { shape, ...encode } = mark.encode;
     const { y, x } = encode;
     const { value: V } = y;
     const { value: X } = x;
@@ -56,6 +56,15 @@ function OutlierY() {
       const hi = upper(I, V);
       return I.filter((i) => V[i] < lo || V[i] > hi);
     });
+    // Only inherit the box's violin shape if the point mark supports it.
+    if (
+      shape?.constant &&
+      shape.value[0] === 'violin' &&
+      !library['mark.point']?.props?.shape?.violin &&
+      !library['shape.point.violin']
+    ) {
+      return [FI, { ...mark, encode }];
+    }
     return [FI, mark];
   };
 }
