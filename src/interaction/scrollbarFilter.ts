@@ -1,3 +1,4 @@
+import { CustomEvent } from '@antv/g';
 import { G2_CLASS_PREFIX } from '../component/constant';
 import { SliderFilter } from './sliderFilter';
 
@@ -36,6 +37,26 @@ export function ScrollbarFilter(options: any = {}) {
       adaptiveMode: false,
       ...options,
     });
-    return interaction(context, _, emitter);
+
+    const trackClickHandlers = Array.from(scrollbars).map((scrollbar: any) => {
+      const { slider } = scrollbar;
+      const onTrackClick = () => {
+        slider.dispatchEvent(
+          new CustomEvent('valuechange', {
+            detail: { value: slider.attributes.values },
+          }),
+        );
+      };
+      slider.addEventListener('trackClick', onTrackClick);
+      return [slider, onTrackClick];
+    });
+
+    const dispose = interaction(context, _, emitter);
+    return () => {
+      for (const [slider, handler] of trackClickHandlers) {
+        slider.removeEventListener('trackClick', handler);
+      }
+      dispose();
+    };
   };
 }
