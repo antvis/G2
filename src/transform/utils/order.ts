@@ -30,7 +30,7 @@ export function createGroups(
   const G = normalizeGroupBy(groupBy)
     .map((k) => [k, columnOf(encode, k)?.[0]] as const)
     .filter(([, column]) => defined(column));
-  const key = (i: number) => G.map(([, V]) => V[i]).join('-');
+  const key = (i: number) => JSON.stringify(G.map(([, V]) => V[i]));
   return Array.from(group(I, key).values());
 }
 
