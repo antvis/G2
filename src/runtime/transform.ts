@@ -351,7 +351,10 @@ function inferChannelType(data: Record<string, Primitive>[], channel): string {
 
 function isField(data: Record<string, Primitive>[], value: string): boolean {
   if (!Array.isArray(data)) return false;
-  return data.some((d) => d[value] !== undefined);
+  return data.some(
+    (d) =>
+      d[value] !== undefined || Object.prototype.hasOwnProperty.call(d, value),
+  );
 }
 
 function normalizedDataSource(data) {
