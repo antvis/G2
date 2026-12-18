@@ -13,7 +13,6 @@ describe('order', () => {
   });
 });
 
-
 describe('createGroups', () => {
   it('does not merge groups whose values only differ around a hyphen', () => {
     const mark = {
