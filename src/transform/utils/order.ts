@@ -30,6 +30,7 @@ export function createGroups(
   const G = normalizeGroupBy(groupBy)
     .map((k) => [k, columnOf(encode, k)?.[0]] as const)
     .filter(([, column]) => defined(column));
+  // Index each field so a-b + c and a + b-c do not share a key.
   const key = (i: number) =>
     G.map(([, V], index) => `${index}-${V[i]}`).join('-');
   return Array.from(group(I, key).values());
