@@ -90,8 +90,8 @@ export const Boxplot: CC<BoxPlotOptions> = (options) => {
   const markTransform = Array.isArray(transform)
     ? transform
     : transform
-      ? [transform]
-      : [];
+    ? [transform]
+    : [];
 
   // Tooltips.
   const boxTooltip = subTooltip(
