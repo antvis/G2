@@ -47,10 +47,14 @@ function upper(I: number[], V: number[]): number {
 function OutlierY() {
   return (I: number[], mark, { library }) => {
     const { shape, ...encode } = mark.encode;
-    const { y, x } = encode;
+    const { y, x, color, series } = encode;
     const { value: V } = y;
     const { value: X } = x;
-    const GI = Array.from(group(I, (i) => X[+i]).values());
+    const { value: C } = color || {};
+    const { value: S } = series || {};
+    const GI = Array.from(
+      group(I, (i) => [X[+i], S?.[+i] ?? C?.[+i]].join('-')).values(),
+    );
     const FI = GI.flatMap((I) => {
       const lo = lower(I, V);
       const hi = upper(I, V);
@@ -83,6 +87,11 @@ export const Boxplot: CC<BoxPlotOptions> = (options) => {
   const { y } = encode;
   const encodeY = { y, y1: y, y2: y, y3: y, y4: y };
   const qy = { y1: q1, y2: q2, y3: q3 };
+  const markTransform = Array.isArray(transform)
+    ? transform
+    : transform
+      ? [transform]
+      : [];
 
   // Tooltips.
   const boxTooltip = subTooltip(
@@ -111,6 +120,7 @@ export const Boxplot: CC<BoxPlotOptions> = (options) => {
       type: 'box',
       data: data,
       transform: [
+        ...markTransform,
         {
           type: 'groupX',
           y: min,
@@ -133,6 +143,7 @@ export const Boxplot: CC<BoxPlotOptions> = (options) => {
       type: 'box',
       data: data,
       transform: [
+        ...markTransform,
         {
           type: 'groupX',
           y: lower,
@@ -150,7 +161,7 @@ export const Boxplot: CC<BoxPlotOptions> = (options) => {
     {
       type: 'point',
       data: data,
-      transform: [{ type: OutlierY }],
+      transform: [...markTransform, { type: OutlierY }],
       encode,
       style: { ...pointStyle },
       tooltip: pointTooltip,

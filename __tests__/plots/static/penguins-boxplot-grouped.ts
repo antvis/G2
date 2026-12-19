@@ -8,10 +8,10 @@ export function penguinsBoxPlotGrouped(): G2Spec {
       type: 'fetch',
       value: 'data/penguins.csv',
     },
+    transform: [{ type: 'dodgeX' }],
     encode: {
       x: 'species',
       color: 'sex',
-      series: 'sex',
       y: 'flipper_length_mm',
     },
   };
