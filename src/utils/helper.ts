@@ -287,6 +287,11 @@ export function deepAssign(
 ): Record<string, unknown> {
   if (level >= maxLevel) return;
   for (const key of Object.keys(src)) {
+    // A parsed JSON spec can carry these keys; recursing into them would
+    // write onto Object.prototype instead of the target object.
+    if (key === '__proto__' || key === 'constructor' || key === 'prototype') {
+      continue;
+    }
     const value = src[key];
     if (!isPlainObject(value) || !isPlainObject(dist[key])) {
       dist[key] = value;
