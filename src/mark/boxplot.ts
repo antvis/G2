@@ -1,11 +1,7 @@
-import {
-  min as d3Min,
-  max as d3Max,
-  quantile,
-  group,
-} from '@antv/vendor/d3-array';
+import { min as d3Min, max as d3Max, quantile } from '@antv/vendor/d3-array';
 import { CompositeMarkComponent as CC } from '../runtime';
 import { BoxPlotMark } from '../spec';
+import { createGroups } from '../transform/utils/order';
 import { subObject } from '../utils/helper';
 import { maybeAnimation, subTooltip } from '../utils/mark';
 
@@ -42,19 +38,14 @@ function upper(I: number[], V: number[]): number {
 }
 
 /**
- * Group marks by x and reserve outlier indexes.
+ * Group marks like groupX and reserve outlier indexes.
  */
 function OutlierY() {
   return (I: number[], mark, { library }) => {
     const { shape, ...encode } = mark.encode;
-    const { y, x, color, series } = encode;
+    const { y } = encode;
     const { value: V } = y;
-    const { value: X } = x;
-    const { value: C } = color || {};
-    const { value: S } = series || {};
-    const GI = Array.from(
-      group(I, (i) => [X[+i], S?.[+i] ?? C?.[+i]].join('-')).values(),
-    );
+    const GI = createGroups(['x', 'color', 'series'], I, mark);
     const FI = GI.flatMap((I) => {
       const lo = lower(I, V);
       const hi = upper(I, V);
