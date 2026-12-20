@@ -28,7 +28,13 @@ export const KDE: DC<KDEOptions> = (options) => {
   return (data) => {
     const gs = Array.from(
       group(data, (d) =>
-        JSON.stringify(groupBy.map((gb) => String(d[gb] ?? ''))),
+        groupBy
+          .map((gb, i) => {
+            const value = String(d[gb] ?? '');
+            // A value can itself contain the next field's separator.
+            return `${i}:${value.length}:${value}`;
+          })
+          .join('-'),
       ).values(),
     );
     return gs.map((g) => {
