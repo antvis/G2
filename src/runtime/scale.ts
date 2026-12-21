@@ -606,7 +606,9 @@ function inferDomainS(values: Primitive[][]) {
     }
   }
   if (min === Infinity) return [];
-  return [min < 0 ? -max : min, max];
+  // Only center the domain at zero when values cross zero, otherwise
+  // [-max, max] is reversed or empty for non-positive values.
+  return [min < 0 && max > 0 ? -max : min, max];
 }
 
 /**
