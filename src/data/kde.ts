@@ -27,7 +27,15 @@ export const KDE: DC<KDEOptions> = (options) => {
   const [yField, sizeField] = as;
   return (data) => {
     const gs = Array.from(
-      group(data, (d) => groupBy.map((gb) => d[gb]).join('-')).values(),
+      group(data, (d) =>
+        groupBy
+          .map((gb, i) => {
+            const value = String(d[gb] ?? '');
+            // A value can itself contain the next field's separator.
+            return `${i}:${value.length}:${value}`;
+          })
+          .join('-'),
+      ).values(),
     );
     return gs.map((g) => {
       const pdfResult = pdf.create(
