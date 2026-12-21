@@ -18,7 +18,10 @@ export function convertAngles(startAngle: number, endAngle: number) {
     endAngle = 2 * Math.PI + endAngle;
   }
 
-  if (startAngle >= endAngle) {
+  // A full turn can come out a few ULPs apart after the modulo (startAngle
+  // PI / 6 and endAngle PI / 6 + 2 * PI end 3e-16 apart), which drew an empty
+  // circle, so treat angles that close as equal.
+  if (startAngle >= endAngle - 1e-10) {
     endAngle = endAngle + 2 * Math.PI;
   }
 
