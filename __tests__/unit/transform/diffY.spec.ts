@@ -23,4 +23,21 @@ describe('DiffY', () => {
     expect(diff([1, 2], [10, 14], [3, 4])).toEqual([3, 4]);
     expect(diff([1, 2], [10, 14])).toEqual([0, 0]);
   });
+
+  it('DiffY() handles tied maxima, negative values and missing values', () => {
+    const X = [1, 2, 1, 2, 3, 3, 3];
+    const Y = [-1, -4, -1, -2, 3, NaN, 8];
+    expect(diff(X, Y)).toEqual([-1, -4, -1, -4, 3, NaN, 8]);
+  });
+
+  it('DiffY() handles a group larger than the function argument limit', () => {
+    const size = 200000;
+    const X = new Array(size).fill(1);
+    const Y = new Array(size).fill(2);
+    Y[0] = 5;
+    Y[size - 1] = 8;
+    const y1 = diff(X, Y);
+    expect(y1[0]).toBe(5);
+    expect(y1[size - 1]).toBe(5);
+  });
 });

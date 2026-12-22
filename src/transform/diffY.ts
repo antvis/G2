@@ -7,9 +7,8 @@ import { createGroups } from './utils/order';
 export type DiffYOptions = Omit<DiffYTransform, 'type'>;
 
 /**
- * The DiffY transform apply offset for y0 channels.
- * Keep y unchanged, set y1 = max(otherY), if y1 > y, remove the data.
- * Keep y1 unchanged as well if there is no other y to compare with.
+ * Set y1 to the smaller of y and the largest other y in the group.
+ * Keep y1 unchanged if there is no other y to compare with.
  */
 export const DiffY: TC<DiffYOptions> = (options = {}) => {
   const { groupBy = 'x' } = options;
@@ -29,15 +28,22 @@ export const DiffY: TC<DiffYOptions> = (options = {}) => {
         newY1[i] = Y1 ? Y1[i] : 0;
         continue;
       }
-      const YG = G.map((i) => +Y[i]);
-      // Process each series.
-      for (let idx = 0; idx < G.length; idx++) {
-        const i = G[idx];
-        // Get the max Y of current group with current Y exclude.
-        const max = Math.max(...YG.filter((_, _i) => _i !== idx));
-        // Diff Y value.
-        newY1[i] = +Y[i] > max ? max : Y[i];
+      // Only a unique maximum can be larger than every other value.
+      let max = -Infinity;
+      let second = -Infinity;
+      let maxIndex = -1;
+      for (const i of G) {
+        newY1[i] = Y[i];
+        const value = +Y[i];
+        if (value > max) {
+          second = Math.max(second, max);
+          max = value;
+          maxIndex = i;
+        } else {
+          second = Math.max(second, value);
+        }
       }
+      if (max > second) newY1[maxIndex] = second;
     }
 
     return [
