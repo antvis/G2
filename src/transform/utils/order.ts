@@ -30,7 +30,12 @@ export function createGroups(
   const G = normalizeGroupBy(groupBy)
     .map((k) => [k, columnOf(encode, k)?.[0]] as const)
     .filter(([, column]) => defined(column));
-  const key = (i: number) => G.map(([, V]) => V[i]).join('-');
+  const key = (i: number) =>
+    G.map(([, V]) => {
+      const value = String(V[i] ?? '');
+      // A value can itself contain the separator.
+      return `${value.length}:${value}`;
+    }).join('-');
   return Array.from(group(I, key).values());
 }
 
