@@ -68,6 +68,17 @@ describe('deepAssign', () => {
     expect(dist.a.b.c.d.g).toBe(6);
   });
 
+  it('deepAssign should not pollute Object.prototype', () => {
+    const dist: Record<string, unknown> = {};
+    deepAssign(dist, JSON.parse('{"__proto__":{"polluted":true}}'));
+    deepAssign(
+      { a: {} },
+      JSON.parse('{"a":{"__proto__":{"polluted":true}}}'),
+    );
+    expect(({} as Record<string, unknown>).polluted).toBeUndefined();
+    expect(dist).toEqual({});
+  });
+
   it('deepAssign(dist, src, maxLevel, level) should specify maxLevel.', () => {
     const dist = { a: { b: { c: 1 }, e: 1 } };
     const src = { a: { b: { c: 2 }, e: 2 } };
