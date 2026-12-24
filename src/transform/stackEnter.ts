@@ -46,9 +46,10 @@ export const StackEnter: TC<StackEnterOptions> = (options) => {
     for (const [, V] of groupEntries) {
       const newGroups = [];
       for (const I of groups) {
-        const G = Array.from(group(I, (i) => V[i]).values());
         // @todo sort by x.
-        newGroups.push(...G);
+        for (const indices of group(I, (i) => V[i]).values()) {
+          newGroups.push(indices);
+        }
       }
       groups = newGroups;
     }
