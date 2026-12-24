@@ -193,6 +193,7 @@ function dataTransform(data: GaugeData, scale) {
 
 function getTextContent(textStyle, { target, total }) {
   const { content } = textStyle;
+  if (typeof content === 'string') return content;
   return content ? content(target, total) : target.toString();
 }
 
