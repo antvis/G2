@@ -1,0 +1,9 @@
+import{h as e}from"./index.esm.C3KVTI7u.js";import"./index.esm.Ccbsm8MY.js";import{n}from"./index.esm.mBj1wnqA.js";import{d as a,o}from"./index.esm.WC0Hd2tE.js";import{t}from"./index.esm.MqcleELZ.js";import{i,n as r,u}from"./src.DOUNRM1C.js";import{t as c}from"./esm.D1bFMGEk.js";var l=new n;l.registerPlugin(new a),l.registerPlugin(new t);var s=new(i(r,{...u(),...c()}))({container:`container`,renderer:l,depth:400});s.options({type:`point3D`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/bmw-prod/2c813e2d-2276-40b9-a9af-cf0a0fb7e942.csv`},encode:{x:`Horsepower`,y:`Miles_per_Gallon`,z:`Weight_in_lbs`,color:`Origin`},coordinate:{type:`cartesian3D`},scale:{x:{nice:!0},y:{nice:!0},z:{nice:!0}},legend:!1,axis:{x:{gridLineWidth:2},y:{gridLineWidth:2,titleBillboardRotation:-Math.PI/2},z:{gridLineWidth:2}}}),s.render().then(()=>{(function(e){let n=e.getContainer(),a=document.createElement(`div`);a.style.display=`flex`,n.insertBefore(a,n.childNodes[0]);let{color:o}=e.getScale(),{domain:t}=o.getOptions(),i=t.map(e=>{let n=document.createElement(`div`),a=o.map(e);return n.style.marginLeft=`1em`,n.innerHTML=`
+    <span style="
+      background-color:${a};
+      display:inline-block;
+      width:10px;
+      height:10px;"
+    ></span>
+    <span>${e}</span>
+    `,n});i.forEach(e=>a.append(e));let r=[...t],u=e.options();for(let e=0;e<i.length;e++){let n=i[e],a=t[e];n.style.cursor=`pointer`,n.onclick=()=>{let e=r.indexOf(a);e===-1?(r.push(a),n.style.opacity=1):(r.splice(e,1),n.style.opacity=.5),c(r)}}function c(n){let{transform:a=[]}=u,o=[{type:`filter`,color:{value:n}},...a];e.options({...u,transform:o,scale:{color:{domain:t}}}),e.render()}})(s);let{canvas:n}=s.getContext(),a=n.getCamera();a.setPerspective(.1,5e3,45,640/480),a.setType(e.ORBITING);let t=new o({style:{intensity:3,fill:`white`,direction:[-1,0,1]}});n.appendChild(t)});

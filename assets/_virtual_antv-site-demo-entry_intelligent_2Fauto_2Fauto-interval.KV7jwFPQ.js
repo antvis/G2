@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";import{u as e}from"./esm.8_gnJqcA.js";var n=new t({container:`container`});n.options({type:e,data:[{price:100,type:`A`},{price:120,type:`B`},{price:150,type:`C`}]}),n.render();

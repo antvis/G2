@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,height:350});e.options({type:`area`,autoFit:!0,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/stocks.json`,transform:[{type:`filter`,callback:t=>t.symbol===`GOOG`}]},encode:{x:t=>new Date(t.date),y:`price`},style:{fill:`l(270) 0:#ffffff 0.5:#7ec2f3 1:#1890ff`}}),e.render();

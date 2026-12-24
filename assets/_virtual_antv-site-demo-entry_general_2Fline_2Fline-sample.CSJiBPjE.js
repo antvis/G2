@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`line`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/bmw-prod/551d80c6-a6be-4f3c-a82a-abd739e12977.csv`},encode:{x:`date`,y:`close`},transform:[{type:`sample`,thresholds:200,strategy:`max`}]}),e.render();

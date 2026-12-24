@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`point`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/basement_prod/6b4aa721-b039-49b9-99d8-540b3f87d339.json`},encode:{x:`height`,y:`weight`,color:`gender`}}),e.render();

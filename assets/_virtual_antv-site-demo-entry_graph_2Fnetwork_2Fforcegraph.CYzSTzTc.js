@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";import{M as e}from"./d3-scale-chromatic.BKkV01qn.js";var n=new t({container:`container`,autoFit:!0});n.options({type:`forceGraph`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/miserable.json`},scale:{color:{range:e}}}),n.render();

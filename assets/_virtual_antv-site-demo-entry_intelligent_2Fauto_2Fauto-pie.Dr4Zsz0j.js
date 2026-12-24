@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";import{u as e}from"./esm.8_gnJqcA.js";var n=new t({container:`container`});n.options({type:e,data:[{type:`分类一`,value:27},{type:`分类二`,value:25},{type:`分类三`,value:18},{type:`分类四`,value:15},{type:`分类五`,value:10},{type:`Other`,value:5}]}),n.render();

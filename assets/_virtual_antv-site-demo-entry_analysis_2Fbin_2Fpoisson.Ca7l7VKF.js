@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";import{g as e}from"./d3-random.DiMQfEzF.js";var n=e(10**2.6),r=new t({container:`container`,autoFit:!0});r.options({type:`rect`,data:Array(5e3).fill(0).map(n),encode:{x:t=>t},transform:[{type:`binX`,y:`count`}],style:{stroke:`white`},tooltip:{title:(t,e,n,r)=>({value:`${r.x.value[e]} ~ ${r.x1.value[e]}`})}}),r.render();

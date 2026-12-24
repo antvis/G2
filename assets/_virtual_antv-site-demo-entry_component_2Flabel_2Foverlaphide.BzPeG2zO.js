@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`line`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/aapl.json`},encode:{x:t=>new Date(t.date),y:`close`},labels:[{text:`close`,transform:[{type:`overlapHide`}]}]}),e.render();

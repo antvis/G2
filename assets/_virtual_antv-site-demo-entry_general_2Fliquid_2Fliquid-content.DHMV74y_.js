@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`liquid`,data:.581,style:{contentFill:`#000`,contentText:`center text`,contentStroke:`#fff`,contentLineWidth:2,outlineBorder:4,outlineDistance:8,waveLength:128}}),e.render();

@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,inset:6});e.options({type:`boxplot`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/morley.json`},encode:{x:`Expt`,y:`Speed`},tooltip:{items:[{name:`min`,channel:`y`},{name:`q1`,channel:`y1`},{name:`q2`,channel:`y2`},{name:`q3`,channel:`y3`},{name:`max`,color:`red`,channel:`y4`}]}}),e.render();

@@ -1,0 +1,2 @@
+import{t}from"./src.DOUNRM1C.js";var e=[{action:`浏览网站`,pv:5e4},{action:`放入购物车`,pv:35e3},{action:`生成订单`,pv:25e3},{action:`支付订单`,pv:15e3},{action:`完成交易`,pv:8e3}],n=new t({container:`container`,autoFit:!0});n.options({type:`interval`,coordinate:{transform:[{type:`transpose`}]},data:e,encode:{x:`action`,y:`pv`,color:`action`,shape:`funnel`},transform:[{type:`symmetryY`}],scale:{x:{padding:0}},animate:{enter:{type:`fadeIn`}},labels:[{text:t=>`${t.action}
+${t.pv}`,position:`inside`,transform:[{type:`contrastReverse`}]}],axis:!1}),n.render();

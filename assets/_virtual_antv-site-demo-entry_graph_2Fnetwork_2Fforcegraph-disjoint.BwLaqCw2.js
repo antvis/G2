@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";import{M as e}from"./d3-scale-chromatic.BKkV01qn.js";var n=new t({container:`container`,width:800,height:800});n.options({type:`forceGraph`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/miserable-disjoint.json`},layout:{joint:!1},scale:{color:{range:e}}}),n.render();

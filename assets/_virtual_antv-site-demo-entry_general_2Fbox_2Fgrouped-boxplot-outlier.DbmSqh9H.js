@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`boxplot`,coordinate:{transform:[{type:`transpose`}]},data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/penguins.json`},encode:{x:`species`,y:`flipper_length_mm`,color:`sex`,series:`sex`}}),e.render();

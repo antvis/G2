@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,width:1e3});e.options({type:`interval`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/bmw-prod/90873879-09d7-4842-a493-03fb560267bc.csv`},transform:[{type:`flexX`,field:`gdp`}],encode:{x:`country`,y:`value`,color:`country`},axis:{y:{labelFormatter:`~s`}},tooltip:{items:[`value`,`gdp`]}}),e.render();

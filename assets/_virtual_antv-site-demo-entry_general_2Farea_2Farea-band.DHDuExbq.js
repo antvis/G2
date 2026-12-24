@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`area`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/temperatures3.json`},scale:{color:{palette:`reds`}},encode:{x:t=>new Date(t.date),y:[`low`,`high`],color:t=>t.high-t.low,series:()=>void 0},style:{gradient:`x`},axis:{x:{title:`date`}}}),e.render();

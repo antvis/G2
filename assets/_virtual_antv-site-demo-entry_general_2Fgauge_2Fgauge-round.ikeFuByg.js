@@ -1,0 +1,2 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`gauge`,data:{value:{target:159,total:400,name:`score`,thresholds:[100,200,400]}},scale:{color:{range:[`#F4664A`,`#FAAD14`,`green`]}},style:{arcShape:`round`,arcLineWidth:2,arcStroke:`#fff`,textContent:(t,e)=>`得分：${t}
+占比：${t/e*100}%`},legend:!1}),e.render();

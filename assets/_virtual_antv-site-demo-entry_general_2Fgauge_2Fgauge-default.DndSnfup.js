@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`gauge`,data:{value:{target:120,total:400,name:`score`}},legend:!1}),e.render();

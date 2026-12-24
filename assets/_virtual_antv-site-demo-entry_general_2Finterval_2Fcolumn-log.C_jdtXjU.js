@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=1e-6,n=new t({container:`container`,autoFit:!0});n.options({type:`interval`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/bmw-prod/fb9db6b7-23a5-4c23-bbef-c54a55fee580.csv`},encode:{x:`letter`,y:`frequency`,y1:e},scale:{y:{type:`log`}},axis:{y:{labelFormatter:t=>t===e?0:t}}}),n.render();

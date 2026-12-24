@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,height:80});e.options({type:`axisX`,scale:{x:{type:`linear`,domain:[5,10],range:[0,1]}},tickCount:10,title:`AxisX`}),e.render();

@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`area`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/unemployment-by-industry.json`},transform:[{type:`stackY`},{type:`normalizeY`}],encode:{x:t=>new Date(t.date),y:`unemployed`,color:`industry`},tooltip:{items:[{channel:`y0`,valueFormatter:`.3f`}]}}),e.render();

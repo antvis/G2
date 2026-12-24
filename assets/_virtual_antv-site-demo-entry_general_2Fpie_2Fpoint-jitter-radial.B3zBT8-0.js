@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`point`,coordinate:{type:`polar`},data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/antvdemo/assets/data/diamond.json`},transform:[{type:`jitter`}],encode:{x:`clarity`,color:`clarity`},legend:!1}),e.render();

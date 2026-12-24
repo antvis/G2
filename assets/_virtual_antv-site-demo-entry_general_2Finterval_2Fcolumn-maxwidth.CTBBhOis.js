@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`interval`,data:[{letter:`A`,frequency:120}],encode:{x:`letter`,y:`frequency`},scale:{x:{padding:.5}},style:{maxWidth:200}}),e.render();

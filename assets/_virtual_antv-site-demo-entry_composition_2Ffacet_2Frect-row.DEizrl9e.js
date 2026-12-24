@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,width:928,height:320,paddingLeft:60,paddingBottom:60});e.options({type:`facetRect`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/anscombe.json`},encode:{x:`series`},children:[{type:`point`,inset:10,encode:{x:`x`,y:`y`},style:{stroke:`#000`}}]}),e.render();

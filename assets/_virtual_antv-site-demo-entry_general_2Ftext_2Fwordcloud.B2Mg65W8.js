@@ -1,0 +1,1 @@
+import{t}from"./src.DOUNRM1C.js";var e=new t({container:`container`,autoFit:!0,paddingTop:40});e.options({type:`wordCloud`,data:{type:`fetch`,value:`https://assets.antv.antgroup.com/g2/philosophy-word.json`},layout:{spiral:`rectangular`,fontSize:[20,100]},encode:{color:`text`}}),e.render();
