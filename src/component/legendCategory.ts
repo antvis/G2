@@ -271,6 +271,11 @@ export const LegendCategory: GCC<LegendCategoryOptions> = (options) => {
       ...(cols !== undefined && { gridCol: cols }),
       ...(gridRow !== undefined && { gridRow }),
       titleText: titleContent(title),
+      // G2 infers field titles as string[]; treat non-array values as explicit overrides
+      // so they are not masked by legendCategory.title: false in the default theme.
+      ...(title !== undefined && !Array.isArray(title)
+        ? { title: Boolean(title) }
+        : null),
       ...inferCategoryStyle(options, context),
     };
 
