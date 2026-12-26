@@ -1,6 +1,22 @@
 import { Filter } from '../../../src/transform/filter';
 
 describe('Filter', () => {
+  it('filters by an array of channel values', () => {
+    const data = [{ id: 'a' }, { id: 'b' }, { id: 'c' }];
+    const [index, mark] = Filter({ color: ['red', 'blue'] })([0, 1, 2], {
+      type: 'point',
+      data,
+      encode: {
+        color: { type: 'column', value: ['blue', 'gray', 'red'] },
+        x: { type: 'column', value: [2, 4, 6] },
+      },
+    } as any);
+
+    expect(index).toEqual([0, 1]);
+    expect(mark.data).toEqual([data[0], data[2]]);
+    expect((mark.encode as any).x.value).toEqual([2, 6]);
+  });
+
   it('keeps missing channel entries aligned with the retained rows', () => {
     const data = [{ id: 'a' }, { id: 'b' }, { id: 'c' }, { id: 'd' }];
     const [index, mark] = Filter({ color: (value) => value === 'keep' })(

@@ -7,8 +7,9 @@ import { columnOf } from './utils/helper';
 export type FilterOptions = Omit<FilterTransform, 'type'>;
 
 function normalizeValue(value) {
+  if (Array.isArray(value)) return [value, true];
   if (typeof value === 'object') return [value.value, value.ordinal];
-  else return [value, true];
+  return [value, true];
 }
 
 function filterWhenNoElements(mark: G2Mark) {
