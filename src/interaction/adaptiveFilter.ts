@@ -215,8 +215,14 @@ function calculateFilteredDomain({
   if (isTargetDiscrete) {
     return getUniqueSortedValues(filteredValues);
   } else {
-    const min = Math.min(...filteredValues);
-    const max = Math.max(...filteredValues);
+    // Use a loop, not Math.min(...values): one value per data point can exceed
+    // the call argument limit and throw "Maximum call stack size exceeded".
+    let min = Infinity;
+    let max = -Infinity;
+    for (const value of filteredValues) {
+      if (value < min) min = value;
+      if (value > max) max = value;
+    }
     return shouldPreserveZeroBaseline ? [0, max] : [min, max];
   }
 }
