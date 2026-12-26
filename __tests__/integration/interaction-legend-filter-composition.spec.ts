@@ -122,6 +122,41 @@ describe('legendFilter in compositions', () => {
     await vi.waitFor(() => expect(fills()).toEqual(['blue', 'red']));
   });
 
+  it.each(['spaceFlex', 'spaceLayer'])(
+    'filters all charts by a legend without a chart in %s',
+    async (type) => {
+      const legend = {
+        type: 'legends',
+        height: 60,
+        scale: {
+          color: {
+            type: 'ordinal',
+            domain: ['A', 'B', 'C'],
+            range: ['red', 'green', 'blue'],
+          },
+        },
+      };
+      await render({
+        type,
+        children: [
+          legend,
+          { ...interval(), legend: false },
+          { ...other(), legend: false },
+        ],
+      } as G2Spec);
+      const all = ['blue', 'green', 'lime', 'navy', 'pink', 'red'];
+      expect(fills()).toEqual(all);
+
+      click(legends()[0], 'B');
+      await vi.waitFor(() =>
+        expect(fills()).toEqual(['blue', 'navy', 'pink', 'red']),
+      );
+
+      click(legends()[0], 'B');
+      await vi.waitFor(() => expect(fills()).toEqual(all));
+    },
+  );
+
   it.each<[string, () => G2Spec]>([
     [
       'facetRect',

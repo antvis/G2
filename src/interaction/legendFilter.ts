@@ -582,8 +582,14 @@ function filterFacets(facets, options) {
 export function LegendFilter() {
   return (context, contexts, emitter) => {
     const { container } = context;
-    // Other views, such as the siblings in a spaceFlex, are not facets.
-    const facets = selectLeafFacetViews(context, contexts);
+    // Other views, such as the siblings in a spaceFlex, are not facets, unless
+    // the view has only legends, which are shared by the other views then.
+    const isLegendOnly = context.options.marks.every(
+      (mark) => mark.type === 'legends',
+    );
+    const facets = isLegendOnly
+      ? contexts.filter((d) => d !== context)
+      : selectLeafFacetViews(context, contexts);
     const isFacet = facets.length > 0;
 
     const channelsOf = (legend) => {
