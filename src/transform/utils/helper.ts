@@ -1,5 +1,10 @@
 import { Primitive } from '../../runtime';
 
+// Let D3 skip missing values without coercing null to zero.
+export function numericAccessor(V: Primitive[]) {
+  return (i: number) => +(V[i] ?? NaN);
+}
+
 export function column(value: Primitive[], field?: string) {
   if (value === null) return undefined;
   return { type: 'column', value, field };
