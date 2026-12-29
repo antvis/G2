@@ -81,8 +81,11 @@ function addObjectDataPath(
 
 function addArrayDataPath(root: Node<any[]>) {
   const name = get(root, ['data', 'name']);
-  if (name.replaceAll) {
-    root.path = name.replaceAll('.', '/').split('/');
+  if (typeof name === 'string') {
+    root.path = name.replaceAll('.', '/').split('/') as any;
+  } else if (!root.data) {
+    // Parents missing in the data are created by stratify without data.
+    root.path = root.id.replace(/^\//, '').split('/') as any;
   }
 
   if (root.children) {
@@ -129,7 +132,8 @@ export function treeDataTransform(
   value
     ? root
         .sum((d) =>
-          layout.ignoreParentValue && (d as Record<string, any>).children
+          !d ||
+          (layout.ignoreParentValue && (d as Record<string, any>).children)
             ? 0
             : field(value)(d),
         )
