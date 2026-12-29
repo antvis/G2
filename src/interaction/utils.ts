@@ -369,13 +369,22 @@ export function renderLink({
 
   if (!link) return [() => {}, () => {}];
 
-  const pointsOf = (element) => element.__data__.points;
+  const edgeOf = (element, neighbor, end: boolean): Vector2[] => {
+    const [p0, p1, p2, p3] = element.__data__.points;
+    const edge = end ? [p1, p2] : [p0, p3];
+    if (element.nodeName !== 'rect') return edge;
 
-  const pathPointsOf = (P0, P1) => {
-    const [, p1, p2] = P0;
-    const [p0, , , p3] = P1;
-    const P: Vector2[] = [p1, p0, p3, p2];
-    return P;
+    // Width limits are applied to the rendered rect after computing the points.
+    const { x, y, width, height } = element.parsedStyle;
+    const transposed = isTranspose(coordinate);
+    const axis = transposed ? 1 : 0;
+    const [start, stop] = transposed ? [y, y + height] : [x, x + width];
+    // Choose the side facing the neighboring bar even on a reversed scale.
+    const position =
+      p0[axis] < neighbor.__data__.points[0][axis] ? stop : start;
+    return edge.map(([px, py]) =>
+      transposed ? [px, position] : [position, py],
+    );
   };
 
   const append = (elements) => {
@@ -393,7 +402,8 @@ export function renderLink({
       const p = d3Path();
       const e0 = sortedElements[i - 1];
       const e1 = sortedElements[i];
-      const [p0, p1, p2, p3] = pathPointsOf(pointsOf(e0), pointsOf(e1));
+      const [p0, p3] = edgeOf(e0, e1, true);
+      const [p1, p2] = edgeOf(e1, e0, false);
       p.moveTo(...p0);
       p.lineTo(...p1);
       p.lineTo(...p2);
