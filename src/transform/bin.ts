@@ -1,9 +1,4 @@
-import {
-  bin as d3Bin,
-  group,
-  thresholdScott,
-  extent,
-} from '@antv/vendor/d3-array';
+import { bin as d3Bin, group, thresholdScott } from '@antv/vendor/d3-array';
 import { defined, subObject } from '../utils/helper';
 import { TransformComponent as TC } from '../runtime';
 import { BinTransform } from '../spec';
@@ -20,8 +15,7 @@ const THRESHOLD = 'thresholds';
 /**
  * @see https://github.com/observablehq/plot/blob/main/src/transforms/bin.js
  */
-function thresholdAuto(values: number[]) {
-  const [min, max] = extent(values);
+function thresholdAuto(values: ArrayLike<number>, min: number, max: number) {
   return Math.min(200, thresholdScott(values, min, max));
 }
 
@@ -62,9 +56,8 @@ export const Bin: TC<BinOptions> = (options = {}) => {
       // For quantitative channels, use extent of bin as group key.
       ...binChannels.map((d, i) => {
         const V = binValues[i];
-        const t = thresholds[d] || thresholdAuto(V as number[]);
         const bins = d3Bin()
-          .thresholds(t)
+          .thresholds(thresholds[d] || thresholdAuto)
           .value((i) => +V[i])(DI);
         const indexKey = new Map(
           bins.flatMap((bin) => {
