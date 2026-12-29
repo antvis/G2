@@ -1,5 +1,5 @@
 import { Linear, createInterpolateValue } from '@antv/scale';
-import { extent, max, rollups } from '@antv/vendor/d3-array';
+import { extent, group, max, rollups } from '@antv/vendor/d3-array';
 import * as d3ScaleChromatic from '@antv/vendor/d3-scale-chromatic';
 import { deepMix, omit, upperFirst } from '@antv/util';
 import { firstOf, lastOf, unique } from '../utils/array';
@@ -253,9 +253,16 @@ function syncFacetsScaleByChannel(
   scales: G2ScaleOptions[],
   channel: 'x' | 'y',
 ): void {
-  const S = scales.filter(
+  const channelScales = scales.filter(
     ({ name, facet = true }) => facet && name === channel,
   );
+  // Use the same keys as within a view. Independent scales have unique keys.
+  for (const matching of group(channelScales, (d) => d.key).values()) {
+    if (matching.length > 1) syncFacetDomains(matching);
+  }
+}
+
+function syncFacetDomains(S: G2ScaleOptions[]): void {
   const D = S.flatMap((d) => d.domain);
   const syncedD = S.every(isQuantitativeScale)
     ? extent(D)
