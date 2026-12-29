@@ -12,6 +12,13 @@ function selectPlotArea(root: DisplayObject): DisplayObject {
   return select(root).select(`.${PLOT_CLASS_NAME}`).node();
 }
 
+/**
+ * Whether the node is the drilled node, one of its ancestors or descendants.
+ */
+export function isOnDrillPath(id: string, path: string): boolean {
+  return id === path || id.startsWith(`${path}/`) || path.startsWith(`${id}/`);
+}
+
 export type DrillDownOptions = {
   originData?: Node<any>[];
   layout?: any;
@@ -167,7 +174,7 @@ export function TreemapDrillDown(drillDownOptions: DrillDownOptions = {}) {
             const filterData = originData
               .filter((item) => {
                 const id = get(item, ['id']);
-                return id && (id.match(`${strPath}/`) || strPath.match(id));
+                return id && isOnDrillPath(id, strPath);
               })
               .map((item) => ({
                 value: item.height === 0 ? get(item, ['value']) : undefined,
