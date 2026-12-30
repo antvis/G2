@@ -1,5 +1,5 @@
 import { deepMix } from '@antv/util';
-import { rollups, sum, Primitive } from '@antv/vendor/d3-array';
+import { rollup, sum, Primitive } from '@antv/vendor/d3-array';
 import { TransformComponent as TC } from '../runtime';
 import { FlexXTransform } from '../spec';
 import { columnOf } from './utils/helper';
@@ -26,11 +26,17 @@ function createReducer(
 export const FlexX: TC<FlexXOptions> = (options = {}) => {
   const { field, channel = 'y', reducer = 'sum' } = options;
   return (I, mark) => {
-    const { data, encode } = mark;
+    const { data, encode, scale } = mark;
     const [x] = columnOf(encode, 'x');
     const V = field ? valueOf(data, field) : columnOf(encode, channel)[0];
     const reducerFunction = createReducer(reducer, V);
-    const flex = rollups(I, reducerFunction, (i) => x[i]).map((d) => d[1]);
+    const flexOf = rollup(I, reducerFunction, (i) => x[i]);
+    // The band scale matches flex with its domain by position, so follow the
+    // domain if it is specified. 1 is the default flex of the band scale.
+    const domain = scale?.x?.domain;
+    const flex = Array.isArray(domain)
+      ? domain.map((d) => flexOf.get(d) ?? 1)
+      : Array.from(flexOf.values());
     return [I, deepMix({}, mark, { scale: { x: { flex } } })];
   };
 };
