@@ -110,7 +110,7 @@ export function elementSelect(
   }) => {
     const filteredElements = elements.filter(filter);
     // Clear states if clicked selected element.
-    if (hasState(element, 'selected')) clear();
+    if (hasState(element, 'selected')) clear(nativeEvent);
     else {
       const k = groupBy(element);
       const group = groupMap.get(k);
@@ -165,7 +165,7 @@ export function elementSelect(
       const hasSelected = elements.some(
         (e) => !groupSet.has(e) && hasState(e, 'selected'),
       );
-      if (!hasSelected) return clear();
+      if (!hasSelected) return clear(nativeEvent);
       // If there are still some selected elements after resetting this group,
       // only remove the link.
       for (const e of group) {
@@ -217,7 +217,7 @@ export function elementSelect(
     if (!region || isClickElement) {
       // Click non-element shape, reset.
       // Such as the rest of content area(background).
-      if (!isClickElement) return clear();
+      if (!isClickElement) return clear(nativeEvent);
       return select({
         event,
         element: getRealElement(el),
@@ -229,7 +229,7 @@ export function elementSelect(
       // Get element at cursor.x position.
       el = findElement(event);
 
-      if (!elementSet.has(el)) return clear();
+      if (!elementSet.has(el)) return clear(nativeEvent);
 
       return select({
         event,
@@ -273,11 +273,14 @@ export function elementSelect(
     const selectedData = !isMultiSelectMode ? data.data.slice(0, 1) : data.data;
     for (const d of selectedData) {
       const element = selectElementByData(elements, d, datum);
+      if (!element) continue;
       click({ target: element, nativeEvent: false });
     }
   };
 
-  const onUnSelect = () => {
+  const onUnSelect = (e) => {
+    const { nativeEvent } = e || {};
+    if (nativeEvent) return;
     clear(false);
   };
 
