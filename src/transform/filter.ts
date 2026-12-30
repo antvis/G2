@@ -99,11 +99,17 @@ export const Filter: TC<FilterOptions> = (options = {}) => {
     }
 
     const newEncodes = Object.entries(encode).map(([key, encode]) => {
+      const values = FI.map((i) => encode.value[i]);
+      // A tuple annotation can have shorter channels than its data. Do not
+      // extend the shared scale with a new category, but retain interior gaps.
+      while (values.length && FI[values.length - 1] >= encode.value.length) {
+        values.pop();
+      }
       return [
         key,
         {
           ...encode,
-          value: FI.map((i) => encode.value[i]),
+          value: values,
         },
       ];
     });

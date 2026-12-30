@@ -1,6 +1,20 @@
 import { Filter } from '../../../src/transform/filter';
 
 describe('Filter', () => {
+  it('does not extend a shorter channel with a missing category', () => {
+    const [, mark] = Filter({ color: ['London'] })([0, 1], {
+      type: 'text',
+      data: [{}, {}],
+      encode: {
+        color: { type: 'column', value: ['London', 'London'] },
+        x: { type: 'column', value: ['Jul'] },
+      },
+    } as any);
+
+    expect((mark.encode as any).x.value).toEqual(['Jul']);
+    expect((mark.encode as any).color.value).toEqual(['London', 'London']);
+  });
+
   it('filters by an array of channel values', () => {
     const data = [{ id: 'a' }, { id: 'b' }, { id: 'c' }];
     const [index, mark] = Filter({ color: ['red', 'blue'] })([0, 1, 2], {
