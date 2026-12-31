@@ -89,11 +89,10 @@ const getIntervalDataRatioTransformFn = (element) => {
 
   const {
     __data__: { data, encode, transform },
-    childNodes,
   } = element.parentNode;
   const isNormalizeY = find(transform, ({ type }) => type === 'normalizeY');
   const yField = get(encode, ['y', 'field']);
-  const value = data[childNodes.indexOf(element)][yField];
+  const value = data[element.__data__.index][yField];
 
   return (newValue, isTheta = false) => {
     if (isNormalizeY || isTheta) {
@@ -250,7 +249,7 @@ export function ElementPointMove(
     // Element click change style.
     const elementClick = (e) => {
       const element = e.target;
-      newSelection = [element.parentNode.childNodes.indexOf(element)];
+      newSelection = [elements.indexOf(element)];
       selectedChange();
       createPoints(element);
     };
@@ -268,9 +267,23 @@ export function ElementPointMove(
       }
     };
 
+    const bindElement = (element) => {
+      element.addEventListener('click', elementClick);
+      element.addEventListener('mouseenter', elementMouseenter);
+      element.addEventListener('mouseleave', elementMouseleave);
+    };
+
+    const unbindElement = (element) => {
+      element.removeEventListener('click', elementClick);
+      element.removeEventListener('mouseenter', elementMouseenter);
+      element.removeEventListener('mouseleave', elementMouseleave);
+    };
+
     // Create select element points.
     const createPoints = (element) => {
       const { attributes, markType, __data__: data } = element;
+      const layer = element.parentNode;
+      const [elementIndex] = newSelection;
       const { stroke: fill } = attributes;
       const { points, seriesTitle, color, title, seriesX, y1 } = data;
       // Transpose Currently only do mark interval;
@@ -282,6 +295,19 @@ export function ElementPointMove(
 
       pointsGroup.removeChildren();
       let downPoint;
+
+      const refreshPoints = () => {
+        if (element.parentNode) return createPoints(element);
+
+        // Moving a point can change the inferred key and replace its element.
+        const next = layer.childNodes.find(
+          (node) => node.__data__.index === data.index,
+        );
+        unbindElement(element);
+        elements[elementIndex] = next;
+        bindElement(next);
+        createPoints(next);
+      };
 
       const updateView = async (x, y, color, markTypes) => {
         setState('elementPointMove', (viewOptions) => {
@@ -450,7 +476,7 @@ export function ElementPointMove(
 
               labelShape.remove();
               pathShape.remove();
-              createPoints(element);
+              refreshPoints();
             };
 
             container.addEventListener('mouseup', mouseupFn);
@@ -607,7 +633,7 @@ export function ElementPointMove(
 
             labelShape.remove();
             pathShape.remove();
-            createPoints(element);
+            refreshPoints();
           };
 
           container.addEventListener('mouseup', mouseupFn);
@@ -622,9 +648,7 @@ export function ElementPointMove(
       if (newSelection[0] === index) {
         createPoints(element);
       }
-      element.addEventListener('click', elementClick);
-      element.addEventListener('mouseenter', elementMouseenter);
-      element.addEventListener('mouseleave', elementMouseleave);
+      bindElement(element);
     });
 
     const rootClick = (e) => {
@@ -649,11 +673,7 @@ export function ElementPointMove(
       emitter.off('element-point:select', elementSelect);
       emitter.off('element-point:unselect', rootClick);
       container.removeEventListener('mousedown', rootClick);
-      elements.forEach((element) => {
-        element.removeEventListener('click', elementClick);
-        element.removeEventListener('mouseenter', elementMouseenter);
-        element.removeEventListener('mouseleave', elementMouseleave);
-      });
+      elements.forEach(unbindElement);
     };
   };
 }
