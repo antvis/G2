@@ -1,0 +1,1 @@
+export{t as loadAnimation}from"./index.esm.DYHaF61u.js";
