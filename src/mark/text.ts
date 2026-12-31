@@ -49,7 +49,11 @@ Text.props = {
   preInference: [
     ...basePreInference(),
     { type: MaybeTuple },
-    { type: MaybeVisualPosition },
+    { type: MaybeVisualPosition, phase: 'before' },
   ],
-  postInference: [...basePostInference(), ...tooltip2d()],
+  postInference: [
+    { type: MaybeVisualPosition, phase: 'after' },
+    ...basePostInference(),
+    ...tooltip2d(),
+  ],
 };
