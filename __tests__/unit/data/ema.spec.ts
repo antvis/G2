@@ -1,4 +1,4 @@
-import { EMA } from '../../../src/data';
+import { EMA, Join } from '../../../src/data';
 
 describe('EMA', () => {
   it('EMA({...}) returns a function  that is used to exponentially smooth the data', async () => {
@@ -91,6 +91,22 @@ describe('EMA', () => {
 
     alpha = -0.1;
     expect(() => EMA({ field: 'y', alpha })(data)).toThrowError();
+  });
+
+  it('resumes smoothing after unmatched join rows without filling the gaps', () => {
+    const join = Join({
+      join: [
+        { day: 2, value: 10 },
+        { day: 4, value: 20 },
+        { day: 5, value: 30 },
+      ],
+      on: ['day', 'day'],
+      select: ['value'],
+    });
+    const data = join([1, 2, 3, 4, 5].map((day) => ({ day })));
+    const result = EMA({ field: 'value', alpha: 0.5, as: 'smooth' })(data);
+
+    expect(result.map((d) => d.smooth)).toEqual([NaN, 10, NaN, 15, 22.5]);
   });
 
   it('Returns an empty array if entered', () => {
