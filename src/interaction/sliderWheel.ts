@@ -8,17 +8,17 @@ import { calculateSensitivityMultiplier } from './utils';
  */
 
 /**
- * Get the real DOM canvas element from G2 container.
+ * Get the DOM element of the renderer from the G2 container.
  * This helper function provides better type safety than using 'as any' directly.
  */
-function getCanvasDOM(container: any): HTMLElement | null {
+function getCanvasDOM(container: any): Element | null {
   try {
     const canvas = container.ownerDocument?.defaultView;
     if (!canvas || typeof canvas.getContextService !== 'function') {
       return null;
     }
     const dom = canvas.getContextService().getDomElement();
-    return dom instanceof HTMLElement ? dom : null;
+    return dom instanceof Element ? dom : null;
   } catch {
     return null;
   }
@@ -111,7 +111,7 @@ export function SliderWheel({
       if (!canvasDOM) return;
 
       // Check if the event target is within our canvas container
-      const target = event.target as HTMLElement;
+      const target = event.target as Node;
       if (!canvasDOM.contains(target)) {
         return;
       }
