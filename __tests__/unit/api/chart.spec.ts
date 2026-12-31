@@ -799,6 +799,41 @@ describe('Chart', () => {
     expect(chart['_hasBindAutoFit']).toBe(false);
   });
 
+  it.each(['destroy', 'disable autoFit'])(
+    'should cancel a pending resize on %s.',
+    async (action) => {
+      const chart = new Chart({
+        autoFit: true,
+        canvas: createNodeGCanvas(640, 480),
+      });
+      await chart.render();
+      const forceFit = vi.spyOn(chart, 'forceFit');
+
+      vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] });
+      try {
+        window.dispatchEvent(new Event('resize'));
+        if (action === 'destroy') {
+          chart.destroy();
+        } else {
+          chart.options({ autoFit: false });
+          await chart.render();
+          chart.options({ autoFit: true });
+          await chart.render();
+        }
+        vi.advanceTimersByTime(300);
+        expect(forceFit).not.toHaveBeenCalled();
+
+        window.dispatchEvent(new Event('resize'));
+        window.dispatchEvent(new Event('resize'));
+        vi.advanceTimersByTime(300);
+        expect(forceFit).toHaveBeenCalledTimes(action === 'destroy' ? 0 : 1);
+      } finally {
+        vi.useRealTimers();
+        if (action !== 'destroy') chart.destroy();
+      }
+    },
+  );
+
   it('chart.forceFit() should be not rerender if size of container do not change.', async () => {
     const canvas = createNodeGCanvas(640, 480);
     const div = canvas.getConfig().container as HTMLDivElement;

@@ -6,7 +6,7 @@ import {
 } from '@antv/g';
 import { Renderer as CanvasRenderer } from '@antv/g-canvas';
 import { Plugin as DragAndDropPlugin } from '@antv/g-plugin-dragndrop';
-import { debounce, get } from '@antv/util';
+import { get } from '@antv/util';
 import EventEmitter from '@antv/event-emitter';
 import { group } from '@antv/vendor/d3-array';
 import { G2Element } from '../utils/selection';
@@ -65,6 +65,7 @@ export class Runtime<Spec extends G2Spec = G2Spec> extends CompositionNode {
   private _plugins: RendererPlugin[];
   // Identifies whether bindAutoFit.
   private _hasBindAutoFit = false;
+  private _resizeTimer: ReturnType<typeof setTimeout>;
   private _rendering = false;
   private _trailingClear = null;
   private _trailing = false;
@@ -489,9 +490,12 @@ export class Runtime<Spec extends G2Spec = G2Spec> extends CompositionNode {
     return promise;
   }
 
-  private _onResize = debounce(() => {
-    this.forceFit();
-  }, 300);
+  private _onResize = () => {
+    clearTimeout(this._resizeTimer);
+    this._resizeTimer = setTimeout(() => {
+      this.forceFit();
+    }, 300);
+  };
 
   private _bindAutoFit() {
     const options = this.options();
@@ -513,6 +517,7 @@ export class Runtime<Spec extends G2Spec = G2Spec> extends CompositionNode {
     if (this._hasBindAutoFit) {
       this._hasBindAutoFit = false;
       window.removeEventListener('resize', this._onResize);
+      clearTimeout(this._resizeTimer);
     }
   }
 }
