@@ -25,14 +25,15 @@ export const SymmetryY: TC<SymmetryYOptions> = (options = {}) => {
     // Group marks into series by specified keys.
     const groups = createGroups(groupBy, I, mark);
     const MY = new Array(groups.length);
+    let maxMiddleY = -Infinity;
     for (let i = 0; i < groups.length; i++) {
       const I = groups[i];
       const Y = I.flatMap((i) => Yn.map(([, V]) => +V[i]));
       const [minY, maxY] = extent(Y);
       MY[i] = (minY + maxY) / 2;
+      maxMiddleY = Math.max(maxMiddleY, MY[i]);
     }
 
-    const maxMiddleY = Math.max(...MY);
     for (let m = 0; m < groups.length; m++) {
       const offset = maxMiddleY - MY[m];
       const I = groups[m];
