@@ -41,6 +41,24 @@ export function selectFacetViews(target, viewInstances) {
   );
 }
 
+/**
+ * Select the innermost facets of the target, a parent always comes before its
+ * facets. A view which draws facets itself is left out, because updating it
+ * draws them again.
+ */
+export function selectLeafFacetViews(target, viewInstances) {
+  // Keys can be undefined or repeat if children of a facet is a function.
+  const keys = new Set([target.options.key]);
+  const facets = viewInstances.filter((d) => {
+    const { key, parentKey } = d.options;
+    if (d === target || parentKey === undefined || !keys.has(parentKey))
+      return false;
+    keys.add(key);
+    return true;
+  });
+  return facets.filter((d) => !d.options.marks.some((mark) => mark.children));
+}
+
 export function selectPlotArea(root: DisplayObject): DisplayObject {
   return select(root).select(`.${PLOT_CLASS_NAME}`).node();
 }

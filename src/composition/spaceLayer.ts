@@ -17,8 +17,10 @@ export const SpaceLayer: CC<SpaceLayerOptions> = () => {
       width: viewWidth,
       height: viewHeight,
       data: layerData,
+      parentKey,
     } = options;
     return children.map(({ data, x, y, width, height, ...rest }) => ({
+      parentKey,
       ...rest,
       data: mergeData(data, layerData),
       x: x ?? viewX,

@@ -17,6 +17,7 @@ export const SpaceFlex: CC<SpaceFlexOptions> = () => {
       ratio = children.map(() => 1),
       padding = 0,
       data: flexData,
+      parentKey,
     } = options;
     const [mainStart, mainSize, crossSize, crossStart] =
       direction === 'col'
@@ -38,6 +39,7 @@ export const SpaceFlex: CC<SpaceFlexOptions> = () => {
         [crossStart]: options[crossStart] || 0,
         [crossSize]: options[crossSize],
         data: newData,
+        parentKey,
         ...rest,
       });
       next += sizes[i] + padding;
