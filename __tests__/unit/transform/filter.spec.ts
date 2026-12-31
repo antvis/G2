@@ -1,4 +1,5 @@
 import { Filter } from '../../../src/transform/filter';
+import { Select } from '../../../src/transform/select';
 
 describe('Filter', () => {
   it('does not extend a shorter channel with a missing category', () => {
@@ -13,6 +14,29 @@ describe('Filter', () => {
 
     expect((mark.encode as any).x.value).toEqual(['Jul']);
     expect((mark.encode as any).color.value).toEqual(['London', 'London']);
+  });
+
+  it('preserves holes and explicit undefined after select reverses a short channel', () => {
+    const data = ['Jul', 17];
+    const [order, selected] = Select({
+      channel: 'y',
+      selector: (I) => I.slice().reverse(),
+    })([0, 1], {
+      type: 'text',
+      data,
+      encode: {
+        x: { type: 'column', value: ['Jul'] },
+        y: { type: 'column', value: [17, undefined] },
+        color: { type: 'column', value: ['London', 'London'] },
+      },
+    } as any);
+    const [, mark] = Filter({ color: (v) => v === 'London' })(order, selected);
+    const { x, y } = mark.encode as any;
+    expect(mark.data).toEqual([17, 'Jul']);
+    expect(0 in x.value).toBe(false);
+    expect(x.value[1]).toBe('Jul');
+    expect(0 in y.value).toBe(true);
+    expect(y.value).toEqual([undefined, 17]);
   });
 
   it('filters by an array of channel values', () => {
