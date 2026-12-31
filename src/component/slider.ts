@@ -72,6 +72,8 @@ export const Slider: GCC<SliderOptions> = (options) => {
           const f = formatter || defaultFormatter;
           const v1 = reverse ? 1 - v : v;
           const tick = invert(scale, v1, true);
+          // No data, no value to label.
+          if (tick === undefined || Number.isNaN(tick?.valueOf())) return '';
           return f(tick);
         },
         sparklineData: inferSparklineData(options, context),
