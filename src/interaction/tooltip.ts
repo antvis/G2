@@ -907,13 +907,11 @@ export function findSeriesElement({
   const selectedItems = elementsByFocus(focus, itemElements);
 
   // Get selected data item from both series element and item element.
-  const selectedSeriesElements = [];
   const selectedSeriesData = [];
   for (const element of seriesElements) {
     const [sortedIndex, X] = elementSortedX.get(element);
     const index = indexByFocus(event, focus, sortedIndex, X);
     if (index !== null) {
-      selectedSeriesElements.push(element);
       const d = seriesData(element, index);
       const { x, y } = d;
       const p = coordinate.map([(x || 0) + offsetX, y || 0]);
@@ -934,8 +932,11 @@ export function findSeriesElement({
     ...selectedItems.map((d) => d.__data__),
   ];
 
-  // Get the displayed tooltip data.
-  const selectedElements = [...selectedSeriesElements, ...selectedItems];
+  // Get the displayed tooltip elements, in the same order as selectedData.
+  const selectedElements = [
+    ...filteredSeriesData.map((d) => d[0].element),
+    ...selectedItems,
+  ];
 
   return { selectedElements, selectedData, filteredSeriesData, abstractX };
 }
