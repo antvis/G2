@@ -38,15 +38,12 @@ export const KDE: DC<KDEOptions> = (options) => {
       ).values(),
     );
     return gs.map((g) => {
-      const pdfResult = pdf.create(
-        g.map((i) => i[field]),
-        {
-          min,
-          max,
-          size,
-          width,
-        },
-      );
+      const pdfResult = pdf.create(g.map((i) => i[field]).filter(defined), {
+        min,
+        max,
+        size,
+        width,
+      });
       const _y = pdfResult.map((result) => result.x);
       const _size = pdfResult.map((result) => result.y);
       return {
