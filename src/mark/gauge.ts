@@ -1,4 +1,4 @@
-import { deepMix, isNumber } from '@antv/util';
+import { deepMix, isNumber, pick } from '@antv/util';
 import { Vector2 } from '@antv/coord';
 import { Group } from '@antv/g';
 import { filterPrefixObject, isUnset, subObject } from '../utils/helper';
@@ -199,7 +199,16 @@ function getTextContent(textStyle, { target, total }) {
 
 export type GaugeOptions = Omit<GaugeMark, 'type'>;
 
-export const Gauge: CC<GaugeOptions> = (options) => {
+export const Gauge: CC<GaugeOptions> = (options, context) => {
+  // The generated marks take precedence over the view during option bubbling.
+  const viewOptions = {
+    coordinate: pick(context?.options?.coordinate, [
+      'startAngle',
+      'endAngle',
+      'innerRadius',
+      'outerRadius',
+    ]),
+  };
   const {
     data = {},
     scale = {},
@@ -223,7 +232,7 @@ export const Gauge: CC<GaugeOptions> = (options) => {
   const shape = arcStyle.shape;
 
   return [
-    deepMix({}, DEFAULT_OPTIONS, {
+    deepMix({}, DEFAULT_OPTIONS, viewOptions, {
       type: 'interval',
       transform: [{ type: 'stackY' }],
       data: totalData,
@@ -233,7 +242,7 @@ export const Gauge: CC<GaugeOptions> = (options) => {
         typeof animate === 'object' ? subObject(animate, 'arc') : animate,
       ...resOptions,
     }),
-    deepMix({}, DEFAULT_OPTIONS, DEFAULT_INDICATOR_OPTIONS, {
+    deepMix({}, DEFAULT_OPTIONS, viewOptions, DEFAULT_INDICATOR_OPTIONS, {
       type: 'point',
       data: targetData,
       scale: newScale,
