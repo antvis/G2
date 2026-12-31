@@ -7,8 +7,9 @@ import { columnOf } from './utils/helper';
 export type FilterOptions = Omit<FilterTransform, 'type'>;
 
 function normalizeValue(value) {
+  if (Array.isArray(value)) return [value, true];
   if (typeof value === 'object') return [value.value, value.ordinal];
-  else return [value, true];
+  return [value, true];
 }
 
 function filterWhenNoElements(mark: G2Mark) {
@@ -98,13 +99,17 @@ export const Filter: TC<FilterOptions> = (options = {}) => {
     }
 
     const newEncodes = Object.entries(encode).map(([key, encode]) => {
+      // Select can reorder indices. Preserve the position of each source
+      // entry, including explicit undefined, without filling missing slots.
+      const values = [];
+      FI.forEach((i, position) => {
+        if (i in encode.value) values[position] = encode.value[i];
+      });
       return [
         key,
         {
           ...encode,
-          value: newIndex
-            .map((i) => encode.value[FI[i]])
-            .filter((v) => v !== undefined),
+          value: values,
         },
       ];
     });
