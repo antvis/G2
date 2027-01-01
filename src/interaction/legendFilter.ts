@@ -16,6 +16,8 @@ export const LEGEND_MAKER_CLASS_NAME = 'legend-category-item-marker';
 
 export const LEGEND_LABEL_CLASS_NAME = 'legend-category-item-label';
 
+const LEGEND_VALUE_CLASS_NAME = 'legend-category-item-value';
+
 export const LEGEND_FOCUS_ICON_CLASS_NAME = 'legend-category-item-focus-group';
 
 export function markerOf(item) {
@@ -130,12 +132,19 @@ function legendFilterOrdinal(
       const value = datum(item);
       const marker = markerOf(item);
       const label = labelOf(item);
+      // Only share the default dimming style, not custom label styles.
+      const valueText =
+        state.unselected === undefined
+          ? item.getElementsByClassName(LEGEND_VALUE_CLASS_NAME)[0]
+          : undefined;
       if (!selectedValues.includes(value)) {
         setM(marker, 'unselected');
         setL(label, 'unselected');
+        if (valueText) setL(valueText, 'unselected');
       } else {
         removeM(marker, 'unselected');
         removeL(label, 'unselected');
+        if (valueText) removeL(valueText, 'unselected');
       }
     }
   };
