@@ -11,8 +11,8 @@ export type NormalizeYOptions = Omit<NormalizeYTransform, 'type'>;
 function normalizeBasis(basis: NormalizeYOptions['basis']) {
   if (typeof basis === 'function') return basis;
   const registry = {
-    min: (I, Y) => min(I, (i) => Y[+i]),
-    max: (I, Y) => max(I, (i) => Y[+i]),
+    min: (I, Y) => min(I, (i) => +(Y[+i] ?? NaN)),
+    max: (I, Y) => max(I, (i) => +(Y[+i] ?? NaN)),
     first: (I, Y) => Y[I[0]],
     last: (I, Y) => Y[I[I.length - 1]],
     mean: (I, Y) => mean(I, (i) => Y[+i]),
