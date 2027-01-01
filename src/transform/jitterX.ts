@@ -2,7 +2,7 @@ import { deepMix } from '@antv/util';
 import { TransformComponent as TC } from '../runtime';
 import { JitterXTransform } from '../spec';
 import { column, columnOf } from './utils/helper';
-import { rangeOf, interpolate } from './jitter';
+import { rangeOf, jitterOf } from './jitter';
 
 export type JitterXOptions = Omit<JitterXTransform, 'type'>;
 
@@ -17,7 +17,7 @@ export const JitterX: TC<JitterXOptions> = (options = {}) => {
     const { x: scaleX } = scale;
     const [X] = columnOf(encode, 'x');
     const rangeX = rangeOf(X, scaleX, padding);
-    const DX = I.map(() => interpolate(random(), ...rangeX));
+    const DX = jitterOf(I, rangeX, random);
     return [
       I,
       deepMix({ scale: { x: { padding: 0.5 } } }, mark, {
