@@ -39,8 +39,8 @@
     "clean": "rimraf lib esm dist",
     "lint-staged": "lint-staged",
     "size": "limit-size",
-    "lint": "eslint ./src ./__tests__ && prettier ./src ./__tests__ --check ",
-    "fix": "eslint ./src ./__tests__ --fix && prettier ./src ./__tests__ --write ",
+    "lint": "cross-env DISABLE_V8_COMPILE_CACHE=1 eslint ./src ./__tests__ && prettier ./src ./__tests__ --check ",
+    "fix": "cross-env DISABLE_V8_COMPILE_CACHE=1 eslint ./src ./__tests__ --fix && prettier ./src ./__tests__ --write ",
     "test": "cross-env TZ=Asia/Shanghai vitest --coverage",
     "test:unit": "cross-env TZ=Asia/Shanghai vitest __tests__/unit/",
     "test:integration": "cross-env TZ=Asia/Shanghai vitest __tests__/integration/",
@@ -135,7 +135,7 @@
   },
   "lint-staged": {
     "*.{ts,tsx}": [
-      "eslint --fix",
+      "cross-env DISABLE_V8_COMPILE_CACHE=1 eslint --fix",
       "prettier --write",
       "git add"
     ]

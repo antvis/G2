@@ -83,6 +83,8 @@ type Reducer = 'sum' | ((I: number[], V: Primitive[]) => Primitive);
 - **channel**: 指定用于计算柱形宽度的编码通道，默认使用 'y' 通道的值。
 - **reducer**: 聚合函数，用于计算最终的宽度值。默认使用 'sum' 求和。
 
+柱形宽度会与 x 比例尺的定义域顺序保持一致。如果同时使用 sortX 排序，请在 `transform` 中将 sortX 放在 flexX 之前。
+
 ## 示例
 
 ### 1. 马利梅柯图（Marimekko Chart）

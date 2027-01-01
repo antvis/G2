@@ -1,5 +1,6 @@
 import { DataComponent as DC } from '../runtime';
 import { EMADataTransform } from '../spec';
+import { defined } from '../utils/helper';
 
 export function ema(values: number[], alpha: number): number[] {
   if (alpha < 0 || alpha > 1) {
@@ -13,14 +14,16 @@ export function ema(values: number[], alpha: number): number[] {
   const smoothed: number[] = [];
 
   for (const point of values) {
-    if (point === null || point === undefined) {
-      // 如果没有数据的话，使用最近的值
+    if (!defined(point)) {
+      // Keep the gap without changing the last smoothed value.
       smoothed.push(point);
-      console.warn('EMA：The value is null or undefined', values);
+      if (point === null || point === undefined) {
+        console.warn('EMA：The value is null or undefined', values);
+      }
       continue;
     }
 
-    if (last === null || last === undefined) {
+    if (!defined(last)) {
       last = point;
     }
 

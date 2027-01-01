@@ -82,6 +82,8 @@ type Reducer = 'sum' | ((I: number[], V: Primitive[]) => Primitive);
 - **channel**: Specifies the encoding channel used to calculate bar width, defaults to using 'y' channel values.
 - **reducer**: Aggregation function used to calculate the final width value. Defaults to 'sum'.
 
+The widths follow the domain of the x scale. When sorting the bars with sortX as well, put sortX before flexX in `transform`.
+
 ## Examples
 
 ### 1. Marimekko Chart
