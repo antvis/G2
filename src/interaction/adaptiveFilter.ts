@@ -264,6 +264,8 @@ export function filterMarkDataByDomain(
   const sourceChannel = shouldFilterXAxis ? 'y' : 'x';
   const targetChannel = shouldFilterXAxis ? 'x' : 'y';
   const allFilteredTargetValues: number[] = [];
+  // Every datum is checked against the domain, so avoid scanning it each time.
+  const discreteDomain = isSourceDiscrete ? new Set(domain) : null;
 
   for (const markData of markDataPairs) {
     const { channelData } = markData;
@@ -291,7 +293,7 @@ export function filterMarkDataByDomain(
       let shouldInclude = false;
 
       if (isSourceDiscrete) {
-        shouldInclude = domain.includes(sourceValue);
+        shouldInclude = discreteDomain.has(sourceValue);
       } else {
         // Handle both numeric and Date domains
         if (domain.length >= 2) {
