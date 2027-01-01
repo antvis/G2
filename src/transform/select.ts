@@ -1,6 +1,7 @@
-import { maxIndex, minIndex } from '@antv/vendor/d3-array';
+import { maxIndex, minIndex, sort } from '@antv/vendor/d3-array';
 import { TransformComponent as TC } from '../runtime';
 import { SelectTransform, Selector } from '../spec';
+import { defined } from '../utils/helper';
 import { columnOf } from './utils/helper';
 import { createGroups } from './utils/order';
 
@@ -27,9 +28,18 @@ function min(I: number[], V: number[]): number[] {
   return [I[i]];
 }
 
+function median(I: number[], V: number[]): number[] {
+  // Unlike d3's medianIndex, this skips missing values and works for strings.
+  const sorted = sort(
+    I.filter((i) => defined(V[i])),
+    (i) => V[i],
+  );
+  return sorted.length ? [sorted[(sorted.length - 1) >> 1]] : first(I, V);
+}
+
 function normalizeSelector(selector: Selector): SelectorFunction {
   if (typeof selector === 'function') return selector;
-  const registry = { first, last, max, min };
+  const registry = { first, last, max, min, median };
   return registry[selector] || first;
 }
 
