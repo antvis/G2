@@ -24,7 +24,7 @@ describe('select', () => {
   });
 
   it.each([
-    ['skips missing values', [1, 2, 100, null, undefined, NaN], [1]],
+    ['skips missing values', [1, 2, 100, null, undefined, NaN, NaN], [1]],
     ['works for strings', ['c', 'a', 'b'], [2]],
     ['works for dates', [new Date(3), new Date(1), new Date(2)], [2]],
     ['falls back to the first datum', [null, null], [0]],
