@@ -19,12 +19,12 @@ function last(I: number[], V: number[]): number[] {
 
 function max(I: number[], V: number[]): number[] {
   const i = maxIndex(I, (i) => V[i]);
-  return [I[i]];
+  return i === -1 ? [] : [I[i]];
 }
 
 function min(I: number[], V: number[]): number[] {
   const i = minIndex(I, (i) => V[i]);
-  return [I[i]];
+  return i === -1 ? [] : [I[i]];
 }
 
 function normalizeSelector(selector: Selector): SelectorFunction {
