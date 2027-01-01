@@ -9,7 +9,12 @@ import {
 import { TransformComponent as TC, Primitive, G2Mark } from '../runtime';
 import { GroupTransform, Reducer } from '../spec';
 import { indexOf } from '../utils/array';
-import { columnOf, column, nonConstantColumn } from './utils/helper';
+import {
+  columnOf,
+  column,
+  nonConstantColumn,
+  numericAccessor,
+} from './utils/helper';
 
 export type GroupNOptions = Omit<
   GroupTransform & {
@@ -39,25 +44,25 @@ function normalizeReducer(reducer: Reducer): [ReducerFunction, Formatter] {
 }
 
 function mean(): [ReducerFunction, Formatter] {
-  const reducer: ReducerFunction = (I, V) => d3Mean(I, (i) => +V[i]);
+  const reducer: ReducerFunction = (I, V) => d3Mean(I, numericAccessor(V));
   const formatter: Formatter = builtinFormatter('mean');
   return [reducer, formatter];
 }
 
 function median(): [ReducerFunction, Formatter] {
-  const reducer: ReducerFunction = (I, V) => d3Median(I, (i) => +V[i]);
+  const reducer: ReducerFunction = (I, V) => d3Median(I, numericAccessor(V));
   const formatter: Formatter = builtinFormatter('median');
   return [reducer, formatter];
 }
 
 function max(): [ReducerFunction, Formatter] {
-  const reducer: ReducerFunction = (I, V) => d3Max(I, (i) => +V[i]);
+  const reducer: ReducerFunction = (I, V) => d3Max(I, numericAccessor(V));
   const formatter: Formatter = builtinFormatter('max');
   return [reducer, formatter];
 }
 
 function min(): [ReducerFunction, Formatter] {
-  const reducer: ReducerFunction = (I, V) => d3Min(I, (i) => +V[i]);
+  const reducer: ReducerFunction = (I, V) => d3Min(I, numericAccessor(V));
   const formatter: Formatter = builtinFormatter('min');
   return [reducer, formatter];
 }
@@ -69,7 +74,7 @@ function count(): [ReducerFunction, Formatter] {
 }
 
 function sum(): [ReducerFunction, Formatter] {
-  const reducer: ReducerFunction = (I, V) => d3Sum(I, (i) => +V[i]);
+  const reducer: ReducerFunction = (I, V) => d3Sum(I, numericAccessor(V));
   const formatter: Formatter = builtinFormatter('sum');
   return [reducer, formatter];
 }
