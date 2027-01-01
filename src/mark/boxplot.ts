@@ -16,7 +16,9 @@ function max(I: number[], V: number[]): number {
 }
 
 function lower(I: number[], V: number[]): number {
-  const lo = q1(I, V) * 2.5 - q3(I, V) * 1.5;
+  const Q1 = q1(I, V);
+  // Rounding can put the fence inside the box when the quartiles are equal.
+  const lo = Math.min(Q1, Q1 * 2.5 - q3(I, V) * 1.5);
   return d3Min(I, (i) => (V[i] >= lo ? V[i] : NaN));
 }
 
@@ -33,7 +35,8 @@ function q3(I: number[], V: number[]): number {
 }
 
 function upper(I: number[], V: number[]): number {
-  const hi = q3(I, V) * 2.5 - q1(I, V) * 1.5;
+  const Q3 = q3(I, V);
+  const hi = Math.max(Q3, Q3 * 2.5 - q1(I, V) * 1.5);
   return d3Max(I, (i) => (V[i] <= hi ? V[i] : NaN));
 }
 

@@ -12,11 +12,14 @@ describe('boxplot outliers', () => {
 
   afterEach(() => chart.destroy());
 
-  async function render(shape, style = {}) {
-    const values = [
+  async function render(
+    shape,
+    style = {},
+    values = [
       118, 126, 135, 142, 150, 161, 172, 183, 194, 205, 218, 231, 243, 255,
       1000,
-    ];
+    ],
+  ) {
     chart.options({
       type: 'boxplot',
       data: values.map((y) => ({ x: 'A', y })),
@@ -76,4 +79,26 @@ describe('boxplot outliers', () => {
       { type: 'box', shape: 'violin', items: { max: 1000 } },
     ]);
   });
+
+  // Rounding puts both unclamped fences at ±1.2000000000000002 here.
+  it.each([
+    [1.2, [0.9, 1.2, 1.2, 1.2, 1.2, 1.2, 1.5]],
+    [-1.2, [-1.5, -1.2, -1.2, -1.2, -1.2, -1.2, -0.9]],
+  ])(
+    'keeps the median %d out of the outliers when the quartiles are equal',
+    async (median, values) => {
+      const [box, ...points] = await render('box', {}, values);
+      expect(box.items).toEqual({
+        min: median,
+        q1: median,
+        q2: median,
+        q3: median,
+        max: median,
+      });
+      expect(points.map(({ items }) => items.outlier)).toEqual([
+        values[0],
+        values[6],
+      ]);
+    },
+  );
 });
