@@ -24,6 +24,20 @@ export function interpolate(t: number, a: number, b: number): number {
 }
 
 /**
+ * Random offsets for the rows in I. They are stored by row index, because I
+ * can be a part of the data, say after a select or sample transform.
+ */
+export function jitterOf(
+  I: number[],
+  range: [number, number],
+  random: () => number,
+): number[] {
+  const offsets: number[] = [];
+  for (const i of I) offsets[i] = interpolate(random(), ...range);
+  return offsets;
+}
+
+/**
  * The jitter transform produce dx and dy channels for marks (especially for point)
  * with ordinal x and y dimension, say to make them jitter in their own space.
  */
@@ -41,8 +55,8 @@ export const Jitter: TC<JitterOptions> = (options = {}) => {
     const [Y] = columnOf(encode, 'y');
     const rangeX = rangeOf(X, scaleX, paddingX);
     const rangeY = rangeOf(Y, scaleY, paddingY);
-    const DY = I.map(() => interpolate(random(), ...rangeY));
-    const DX = I.map(() => interpolate(random(), ...rangeX));
+    const DY = jitterOf(I, rangeY, random);
+    const DX = jitterOf(I, rangeX, random);
     return [
       I,
       deepMix(
