@@ -33,7 +33,11 @@ function normalizeSample(
     // Keep more data as possible.
     const frameSize = Math.max(1, Math.floor(I.length / thresholds));
     const frames = getFrames(I, frameSize);
-    return frames.flatMap((frame) => sampleFunction(frame, X, Y));
+    return frames.map((frame) => {
+      // There is no min, max or median in a frame without numbers.
+      const [i = frame[0]] = sampleFunction(frame, X, Y);
+      return i;
+    });
   };
 }
 
