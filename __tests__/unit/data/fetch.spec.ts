@@ -28,3 +28,43 @@ describe.skip('Fetch', () => {
     expect(data[0].weight).toEqual(5);
   });
 });
+
+describe('Fetch format', () => {
+  const builtinFetch = global.fetch;
+
+  beforeAll(() => {
+    // @ts-ignore
+    global.fetch = async () => ({
+      text: async () => 'name,value\ncsv,1',
+      json: async () => [{ name: 'json', value: 1 }],
+    });
+  });
+
+  afterAll(() => {
+    global.fetch = builtinFetch;
+  });
+
+  it.each([
+    ['data/a.csv', 'csv'],
+    ['data/a.json', 'json'],
+    ['https://example.com/a.csv?v=1.2', 'csv'],
+    ['https://example.com/a.json?token=ab.cd#top', 'json'],
+    ['https://example.com/a.csv#top', 'csv'],
+    ['https://example.com/a.json?from=b.csv', 'json'],
+    ['https://example.com/download?file=a.csv', 'csv'],
+  ])('infers the format of %s', async (value, name) => {
+    const data = await Fetch({ value })({});
+    expect(data[0]).toEqual({ name, value: 1 });
+  });
+
+  it('prefers the specified format', async () => {
+    const data = await Fetch({ value: 'data/a.json', format: 'csv' })({});
+    expect(data[0]).toEqual({ name: 'csv', value: 1 });
+  });
+
+  it('throws for an unknown format', async () => {
+    await expect(Fetch({ value: 'data/a.txt?v=1' })({})).rejects.toThrow(
+      'Unknown format',
+    );
+  });
+});

@@ -5,10 +5,24 @@ import { identity } from '../utils/helper';
 
 export type FetchOptions = Omit<FetchConnector, 'type'>;
 
+function extensionOf(path: string): string {
+  return path.split('.').pop();
+}
+
+/**
+ * Infer the format from the file extension. The query string and the hash come
+ * after the extension, so they are only used if the path does not have one,
+ * such as `/download?file=data.csv`.
+ */
+function formatOf(url: string): string {
+  const extension = extensionOf(url.replace(/[?#].*$/, ''));
+  return ['csv', 'json'].includes(extension) ? extension : extensionOf(url);
+}
+
 export const Fetch: DC<FetchOptions> = (options) => {
   const {
     value,
-    format = value.split('.').pop(),
+    format = formatOf(value),
     delimiter = ',',
     autoType = true,
   } = options;
