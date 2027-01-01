@@ -23,7 +23,12 @@ export const DodgeX: TC<DodgeXOptions> = (options = {}) => {
     const { series: scaleSeries } = scale;
     const [Y] = columnOf(encode, 'y');
     const [S] = maybeColumnOf(encode, 'series', 'color');
-    const domainSeries = domainOf(S, scaleSeries);
+    const createComparator = normalizeComparator(orderBy);
+    const domain = domainOf(S, scaleSeries);
+    // Without orderBy each series keeps its own place in every group, so the
+    // places are reversed rather than the elements of each group.
+    const domainSeries =
+      reverse && !createComparator ? [...domain].reverse() : domain;
     const newMark = deepMix({}, mark, {
       scale: {
         series: {
@@ -35,7 +40,6 @@ export const DodgeX: TC<DodgeXOptions> = (options = {}) => {
 
     // Create groups and apply specified order for each group.
     const groups = createGroups(groupBy, I, mark);
-    const createComparator = normalizeComparator(orderBy);
 
     if (!createComparator) {
       return [I, deepMix(newMark, { encode: { series: column(S) } })];
