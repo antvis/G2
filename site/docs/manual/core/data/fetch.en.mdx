@@ -38,7 +38,7 @@ Here is an example:
 | Property  | Description                                                                 | Type                                                         | Default                                              |
 | --------- | --------------------------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------- |
 | value     | Network address for fetch request                                           | string                                                       | []                                                   |
-| format    | Data format type of remote file, determines parsing method                  | `'json' \| 'csv'`                                            | Default takes the suffix after the last `.` in value |
+| format    | Data format type of remote file, determines parsing method                  | `'json' \| 'csv'`                                            | Default takes the file extension in value, without the query string and hash |
 | delimiter | Delimiter for parsing CSV files                                             | string                                                       | `,`                                                  |
 | autoType  | Whether to automatically determine column data types when parsing CSV files | boolean                                                      | true                                                 |
 | transform | Transform operations on loaded data                                         | [DataTransform](/en/manual/core/data/overview/#datatransform) | []                                                   |
