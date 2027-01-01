@@ -17,8 +17,9 @@ export function lttb(
   const y = (i: number) => Y[I[i]] * 1;
   const sampled = [];
 
-  // Bucket size. Leave room for start and end data points.
-  const every = (length - 2) / (thresholds - 2);
+  // Multiply before dividing so an integral boundary cannot round down.
+  const bucketStart = (i: number) =>
+    Math.floor((i * (length - 2)) / (thresholds - 2)) + 1;
 
   let a = 0; // Initially a is the first point in the triangle.
   let maxArea;
@@ -31,9 +32,8 @@ export function lttb(
     // Calculate point average for next bucket (containing c).
     let avgX = 0;
     let avgY = 0;
-    let start = Math.floor((i + 1) * every) + 1;
-    let end = Math.floor((i + 2) * every) + 1;
-    end = Math.min(end, length);
+    let start = bucketStart(i + 1);
+    const end = Math.min(bucketStart(i + 2), length);
     const size = end - start;
 
     for (; start < end; start++) {
@@ -44,8 +44,8 @@ export function lttb(
     avgY /= size;
 
     // Get the range for this bucket.
-    let frameStart = Math.floor((i + 0) * every) + 1;
-    const frameEnd = Math.floor((i + 1) * every) + 1;
+    let frameStart = bucketStart(i);
+    const frameEnd = bucketStart(i + 1);
 
     // Point a.
     const pointA = [x(a), y(a)];

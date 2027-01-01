@@ -7,4 +7,10 @@ describe('lttb', () => {
     const Y = [0, 0, 10, 0, 0];
     expect(lttb(I, X, Y, 3)).toEqual([0, 2, 4]);
   });
+
+  it('keeps a peak just before the last point with fractional bucket sizes', () => {
+    const I = Array.from({ length: 120 }, (_, i) => i);
+    const Y = I.map((i) => (i === 118 ? 100 : 0));
+    expect(lttb(I, I, Y, 60).slice(-2)).toEqual([118, 119]);
+  });
 });
